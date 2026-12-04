@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>697 首程控股 每週股價分析 2026-11-30 至 12-04</title>
+<style>
+html { font-size: 32px; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; padding: 0;
+  background: #f0e8d8;
+  color: #1a1a16;
+  font-family: -apple-system, "Segoe UI", "Noto Sans HK", "Microsoft JhengHei", sans-serif;
+  font-size: 1rem;
+  line-height: 2.0;
+  -webkit-text-size-adjust: 100%;
+}
+.wrap { max-width: 1180px; margin: 0 auto; padding: 28px 22px 60px; }
+h1, h2, h3 { font-family: Georgia, "Noto Serif HK", "Times New Roman", serif; line-height: 1.35; }
+h1 { font-size: 2rem; margin: 0 0 8px; letter-spacing: .5px; }
+h2 { font-size: 1.35rem; margin: 44px 0 16px; padding-bottom: 10px; border-bottom: 3px solid #4a6b3a; }
+h3 { font-size: 1.1rem; margin: 26px 0 10px; color: #3d5a2e; }
+.header {
+  background: linear-gradient(140deg, #3d5a2e 0%, #5c7d45 55%, #8a6f43 100%);
+  color: #f7f2e4; border-radius: 18px; padding: 34px 30px; margin-bottom: 10px;
+  box-shadow: 0 8px 26px rgba(60,80,45,.24);
+}
+.header .ticker { font-size: .62em; opacity: .85; font-weight: normal; letter-spacing: 1px; }
+.subtitle { font-size: .82rem; opacity: .95; margin-top: 6px; }
+.gen { font-size: .58rem; opacity: .8; margin-top: 14px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; margin: 26px 0 6px; }
+.card {
+  background: #fbf6e9; border: 2px solid #d8cbb0; border-left: 7px solid #4a6b3a;
+  border-radius: 12px; padding: 18px 20px; min-width: 0;
+}
+.card .lab { font-size: .62rem; letter-spacing: .6px; color: #6b6355; text-transform: uppercase; overflow-wrap: anywhere; }
+.card .val { font-family: Georgia, serif; font-size: 1.5rem; font-weight: bold; margin-top: 4px; letter-spacing: -.5px; white-space: nowrap; }
+.card .note { font-size: .58rem; color: #7a7263; margin-top: 4px; }
+.card.hi { border-left-color: #2f7d3b; }
+.card.lo { border-left-color: #a8342a; }
+.card.gold { border-left-color: #b4882f; background: #fdf7e3; }
+.up { color: #2f7d3b !important; font-weight: bold; }
+.down { color: #a8342a !important; font-weight: bold; }
+.flat { color: #6b6355 !important; }
+.sub { font-size: .55rem; color: #7a7263; font-weight: normal; }
+.big-up { color: #2f7d3b; }
+.big-down { color: #a8342a; }
+.tscroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0 6px; border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; background: #fbf6e9; border-radius: 12px; overflow: hidden; font-size: .82rem; }
+th { background: #4a6b3a; color: #f7f2e4; font-weight: bold; text-align: right; padding: 14px 14px; font-size: .62rem; letter-spacing: .5px; white-space: nowrap; }
+th:first-child { text-align: left; }
+td { padding: 15px 14px; border-bottom: 1px solid #e2d7c1; text-align: right; white-space: nowrap; }
+td:first-child { text-align: left; white-space: normal; }
+tbody tr:last-child td { border-bottom: none; }
+tbody tr:nth-child(even) { background: #f6efdf; }
+tr.hl { background: #eef3e6 !important; box-shadow: inset 4px 0 0 #4a6b3a; }
+.badge { display: inline-block; background: #4a6b3a; color: #f7f2e4; font-size: .48rem; padding: 1px 8px; border-radius: 20px; vertical-align: middle; margin-left: 6px; font-weight: normal; letter-spacing: .5px; }
+.box { border-radius: 12px; padding: 20px 24px; margin: 20px 0; font-size: .78rem; line-height: 1.9; overflow-wrap: anywhere; }
+.info { background: #fdf7e3; border: 2px solid #e3cd93; border-left: 7px solid #b4882f; }
+.warn { background: #fbf0e8; border: 2px solid #e0bfa8; border-left: 7px solid #a8342a; }
+.ok { background: #eef3e6; border: 2px solid #c3d4b2; border-left: 7px solid #4a6b3a; }
+.box b.t { display: block; font-size: .85rem; margin-bottom: 8px; font-family: Georgia, serif; }
+ul { padding-left: 1.15em; margin: 10px 0; }
+li { margin-bottom: 10px; font-size: .8rem; }
+.kv { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin: 12px 0; }
+.kv div { background: #fbf6e9; border: 2px solid #e2d7c1; border-radius: 10px; padding: 14px 16px; font-size: .72rem; }
+.kv b { display: block; font-size: 1.1rem; font-family: Georgia, serif; margin-top: 2px; }
+.bar-wrap { background: #e6dcc6; border-radius: 10px; height: 34px; position: relative; margin: 18px 0 8px; border: 2px solid #d8cbb0; }
+.bar-fill { background: linear-gradient(90deg, #8a6f43, #4a6b3a); height: 100%; border-radius: 8px; }
+.bar-mark { position: absolute; top: -10px; bottom: -10px; width: 5px; background: #a8342a; border-radius: 3px; }
+.bar-lab { display: flex; justify-content: space-between; font-size: .58rem; color: #6b6355; }
+.footer { margin-top: 54px; padding-top: 22px; border-top: 2px solid #d8cbb0; font-size: .55rem; color: #7a7263; line-height: 1.9; }
+@media (max-width: 700px) {
+  html { font-size: 26px; }
+  .wrap { padding: 18px 14px 46px; }
+  h1 { font-size: 1.55rem; }
+  .header { padding: 26px 20px; }
+  .cards { grid-template-columns: 1fr; gap: 10px; }
+  .card { padding: 13px 14px; }
+  .card .val { font-size: 1.25rem; }
+  table { font-size: 1rem; min-width: 620px; }
+  th, td { padding: 12px 8px; }
+  ul, li { font-size: 1rem; }
+  .box { font-size: 1rem; padding: 16px 16px; }
+  .kv div { font-size: .9rem; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="header">
+    <h1>📊 697 首程控股 <span class="ticker">0697.HK</span></h1>
+    <div class="subtitle">每週股價分析 · 2026年11月30日（一）至 2026年12月4日（五）</div>
+    <div class="gen">生成時間：2026-12-04 20:0x HKT · 數據源：Yahoo Finance 日線（權威）＋ 騰訊 gtimg 日線（交叉核實）</div>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="lab">週開市價</div>
+      <div class="val">$1.220</div>
+      <div class="note">11/30 開市（上週五收 $1.200）</div>
+    </div>
+    <div class="card hi">
+      <div class="lab">週最高</div>
+      <div class="val big-up">$1.295</div>
+      <div class="note">12/04 創出</div>
+    </div>
+    <div class="card lo">
+      <div class="lab">週最低</div>
+      <div class="val big-down">$1.190</div>
+      <div class="note">11/30 創出</div>
+    </div>
+    <div class="card">
+      <div class="lab">週收市價</div>
+      <div class="val">$1.265</div>
+      <div class="note">12/04 收市</div>
+    </div>
+    <div class="card up_card gold">
+      <div class="lab">週變幅（對上週五收市）</div>
+      <div class="val up">+0.065</div>
+      <div class="note">+5.42% · $1.200 → $1.265</div>
+    </div>
+    <div class="card gold">
+      <div class="lab">全週總成交</div>
+      <div class="val">9,225.8 萬股</div>
+      <div class="note">92,257,800 股 · 日均 1,845.2 萬股</div>
+    </div>
+  </div>
+
+  <h2>📅 逐日行情（本週 5 個交易日）</h2>
+  <div class="tscroll">
+    <table>
+      <thead><tr>
+        <th>日期</th><th>開市</th><th>最高</th><th>最低</th><th>收市</th><th>日內變幅<br><span style="font-weight:normal;opacity:.85">（收市 vs 開市）</span></th><th>成交量（股）</th>
+      </tr></thead>
+      <tbody>
+      <tr><td><b>11/30</b><br><span class="sub">星期一</span></td><td>1.220</td><td>1.285</td><td>1.190</td><td><b>1.280</b></td><td class="up">▲ 0.060<br><span class="sub">4.92%</span></td><td>32,343,400</td></tr>
+      <tr><td><b>12/01</b><br><span class="sub">星期二</span></td><td>1.265</td><td>1.265</td><td>1.230</td><td><b>1.235</b></td><td class="down">▼ -0.030<br><span class="sub">-2.37%</span></td><td>14,980,000</td></tr>
+      <tr><td><b>12/02</b><br><span class="sub">星期三</span></td><td>1.235</td><td>1.250</td><td>1.200</td><td><b>1.230</b></td><td class="down">▼ -0.005<br><span class="sub">-0.40%</span></td><td>15,348,400</td></tr>
+      <tr><td><b>12/03</b><br><span class="sub">星期四</span></td><td>1.230</td><td>1.260</td><td>1.225</td><td><b>1.260</b></td><td class="up">▲ 0.030<br><span class="sub">2.44%</span></td><td>10,308,000</td></tr>
+      <tr><td><b>12/04</b><br><span class="sub">星期五</span></td><td>1.270</td><td>1.295</td><td>1.245</td><td><b>1.265</b></td><td class="down">▼ -0.005<br><span class="sub">-0.39%</span></td><td>19,278,000</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="box info">
+    <b class="t">📌 本週行情骨幹</b>
+    星期一（11/30）一支大陽燭由 $1.220 直上 $1.285，收 $1.280，單日成交 32,343,400 股（全週最大）；
+    之後三日（12/01–12/03）橫行整固，區間 $1.200–$1.265；星期五（12/04）開高 $1.270，曾觸全週高位 $1.295，尾段回順收 $1.265。
+    全週收市 $1.265 較上週五（11/27）收市 $1.200 升 $+0.065（+5.42%），
+    由本週開市價 $1.220 計則升 $+0.045（+3.69%）。
+  </div>
+
+  <h2>📈 近 5 週趨勢</h2>
+  <div class="tscroll">
+    <table>
+      <thead><tr>
+        <th>交易週</th><th>週開市</th><th>週最高</th><th>週最低</th><th>週收市</th><th>週變幅</th><th>週成交（股）</th>
+      </tr></thead>
+      <tbody>
+      <tr class="hl"><td><b>11/30–12/04</b> <span class="badge">本週</span></td><td>1.220</td><td>1.295</td><td>1.190</td><td><b>1.265</b></td><td class="up">+0.065<br><span class="sub">+5.42%</span></td><td>92,257,800</td></tr>
+      <tr><td><b>11/23–11/27</b></td><td>1.120</td><td>1.210</td><td>1.080</td><td><b>1.200</b></td><td class="up">+0.075<br><span class="sub">+6.67%</span></td><td>95,111,239</td></tr>
+      <tr><td><b>11/16–11/20</b></td><td>1.200</td><td>1.200</td><td>1.085</td><td><b>1.125</b></td><td class="down">-0.065<br><span class="sub">-5.46%</span></td><td>99,497,761</td></tr>
+      <tr><td><b>11/09–11/13</b></td><td>1.245</td><td>1.275</td><td>1.185</td><td><b>1.190</b></td><td class="down">-0.050<br><span class="sub">-4.03%</span></td><td>62,900,000</td></tr>
+      <tr><td><b>11/02–11/06</b></td><td>1.215</td><td>1.305</td><td>1.195</td><td><b>1.240</b></td><td class="up">+0.035<br><span class="sub">+2.90%</span></td><td>82,182,313</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="box ok">
+    <b class="t">🔁 五週脈絡：$1.080 見底 → 連兩週反彈</b>
+    十一月中旬連續兩週下挫（11/09 週 -4.03%、11/16 週 -5.46%），11/23 低見 $1.080 之後由 11/26 起反彈；
+    本週收 $1.265，較 11 月低位 $1.080 回升 $+0.185（+17.13），
+    亦已收復 11/13 週（收 $1.190）以來嘅跌幅。近五週形態屬「急跌後 V 形反彈」，本週 $1.265 係近五週最高嘅週收市價。
+  </div>
+
+  <h2>📊 成交量分析</h2>
+  <div class="kv">
+    <div>本週總成交<b>92,257,800 股</b></div>
+    <div>日均成交<b>18,451,560 股</b></div>
+    <div>上週總成交（11/23–11/27）<b>95,111,239 股</b></div>
+    <div>週環比<b class="down">-3.0%</b></div>
+    <div>最活躍一日<b>11/30 · 32,343,400 股</b></div>
+    <div>最靜一日<b>12/03 · 10,308,000 股</b></div>
+  </div>
+  <ul>
+    <li><b>量價配合：</b>本週最大成交（11/30 32,343,400 股）正好係升幅最大一日（+$0.080 / +6.67%），典型「放量突破」；之後整固期成交逐日縮（12/03 只 10,308,000 股），屬健康嘅「升勢後縮量消化」，唔似派貨。</li>
+    <li><b>週環比：</b>本週 92,257,800 股 vs 上週 95,111,239 股，減少 2,853,439 股。上升動力集中喺頭一日，後四日平均只有 14,978,600 股。</li>
+    <li><b>與 11 月低位比較：</b>11/16–11/20 週成交 99,497,761 股（恐慌拋售期），本週量能已回落至正常水平，投機性拋壓明顯減弱。</li>
+  </ul>
+
+  <h2>🎯 52 週位置</h2>
+  <div class="bar-wrap"><div class="bar-fill" style="width: 13.7%"></div><div class="bar-mark" style="left: calc(13.7% - 2px)"></div></div>
+  <div class="bar-lab"><span>52週低 $1.080（2026-11-23）</span><span>現價 $1.265</span><span>52週高 $2.430（2026-02-23）</span></div>
+  <div class="box info">
+    <b class="t">📍 現價處於 52 週區間 13.7% 位置</b>
+    52 週高位 $2.430（2026-02-23），52 週低位 $1.080（2026-11-23）。
+    現價 $1.265 距 52 週高仍差 $1.165（-47.94%），距 52 週低高出 $0.185（+17.13）。
+    即中長線仍喺低位區間反彈，未重返年內高位。
+  </div>
+
+  <h2>🧭 技術觀察與關鍵價位</h2>
+  <div class="kv">
+    <div>短線阻力<b>$1.295</b><br><span class="sub">本週高位 1.295 / 前密集區</span></div>
+    <div>主要阻力<b>$1.305</b><br><span class="sub">10 月中高位區</span></div>
+    <div>短線支持<b>$1.200</b><br><span class="sub">12/02 低位 $1.200 附近</span></div>
+    <div>強支持<b>$1.080</b><br><span class="sub">11 月低位 1.080</span></div>
+  </div>
+  <ul>
+    <li><b>短線形勢：</b>連升 3 個交易日（12/02 見 $1.200 後回升），週五收 $1.265 仍守住 12/01 以來嘅 $1.23 支持，短線屬偏強整固。</li>
+    <li><b>突破確認條件：</b>要企穩 $1.295 以上收市並配合單日 2,500 萬股以上成交，才算有效突破；若只係日內觸及而收市回落（如本週五），仍屬假突破風險。</li>
+    <li><b>風險訊號：</b>跌穿 $1.200 收市 → 本週反彈結構破壞，下一站睇 $1.080。</li>
+    <li><b>波幅：</b>本週全週高低波幅 $0.105（8.82%），對比上週 $0.130，波幅收窄，屬牛皮待變。</li>
+  </ul>
+
+  <h2>🔍 數據核實聲明（重要）</h2>
+  <div class="box warn">
+    <b class="t">⚠️ 為何報告數字同「即市通知」唔一樣？</b>
+    <ul>
+      <li><b>成交量：</b>本地逐筆 poll 記錄（price_alert.py）今日報 <b>64,746,000 股</b>，但 Yahoo 日線係 <b>19,278,000 股</b>（前者係 70.2%）。原因：逐筆 poll 每分鐘重複讀同一分鐘 bar，會重複累計。本報告一律用交易所日線為權威。</li>
+      <li><b>開市／高低價：</b>本地 CSV 首筆記錄好多時係前收市價沿用（09:00–09:45 Yahoo 分鐘 bar 未更新），所以即市通知嘅「開市 $1.260」其實唔係真開市價；本報告用日線 Open $1.220。</li>
+      <li><b>兩源核實：</b>Yahoo 日線 vs 騰訊 gtimg 日線，五個交易日 <b>OHLC 全部一致</b>；只有 12/04 成交量有輕微差異（騰訊 19,048,000 股 vs Yahoo 19,278,000 股，收市後微調屬正常）。</li>
+      <li><b>價格調整：</b>本報告全部用<b>未經股息調整嘅實際成交價</b>。若用「除息調整價」（yfinance 預設 auto_adjust），2026 年 2 月嘅高位會被調低約 $0.086（$2.430 → $2.344），會令 52 週高位同現價距離失真，所以唔採用。</li>
+    </ul>
+  </div>
+
+  <div class="footer">
+    報告由 無虛 (mo mo) 自動生成 · 2026-12-04 · 697 首程控股（0697.HK）每週分析<br>
+    數據源：Yahoo Finance 日線（OHLCV 權威）＋ 騰訊 gtimg 日線（交叉核實）<br>
+    本報告為數據統計與客觀觀察，不構成任何投資建議。價格資料以交易所正式公佈為準。
+  </div>
+
+</div>
+</body>
+</html>
