@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>697 首程控股 每日朝早報告 — 2026-12-07</title>
+<style>
+  html { font-size: 32px; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #14161f; color: #e8eaf0;
+    font-family: "Noto Sans HK", "Microsoft JhengHei", system-ui, sans-serif;
+    line-height: 2.0; padding: 26px 22px 70px; max-width: 960px; margin: 0 auto;
+    overflow-wrap: anywhere; word-break: break-word;
+  }
+  .hd { text-align: center; padding: 26px 0 18px; border-bottom: 2px solid #2a2e3d; margin-bottom: 26px; }
+  h1 { font-size: 1.45rem; color: #ffd700; letter-spacing: 1px; line-height: 1.5; }
+  .ticker { display: inline-block; font-size: 1rem; color: #9aa3bd; background: #232838; padding: 4px 16px; border-radius: 10px; margin-top: 10px; }
+  .sub { font-size: 1rem; color: #9aa3bd; margin-top: 12px; }
+  .badge { display: inline-block; padding: 6px 18px; border-radius: 10px; font-size: 1rem; margin-top: 12px; background: #2a2e3d; color: #ffd700; border: 1px solid #3a4055; }
+  h2 { font-size: 1.15rem; color: #ffd700; margin: 42px 0 14px; padding-left: 14px; border-left: 7px solid #ffd700; line-height: 1.6; }
+  h3 { font-size: 1rem; color: #ffd9a0; margin: 26px 0 10px; }
+  p, li { font-size: 1rem; }
+  ul, ol { padding-left: 1.4rem; margin: 10px 0; }
+  li { margin: 8px 0; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin: 22px 0; }
+  .card { background: #1e2231; border: 1px solid #2f3448; border-radius: 14px; padding: 20px 18px; text-align: center; }
+  .card .lb { font-size: 1rem; color: #8a93ab; }
+  .card .v { font-size: 1.35rem; font-weight: 700; color: #fff; margin-top: 4px; line-height: 1.4; }
+  .card .v.up { color: #4cd97b; } .card .v.down { color: #ff6b6b; } .card .v.flat { color: #ffd700; }
+  .card .sm { font-size: 1rem; color: #8a93ab; margin-top: 4px; }
+  .box { border-radius: 14px; padding: 18px 20px; margin: 16px 0; font-size: 1rem; }
+  .box.green { background: #14281a; border: 1px solid #1f6b3a; }
+  .box.red { background: #2a1418; border: 1px solid #6b1f2a; }
+  .box.gold { background: #2a2418; border: 1px solid #6b5a1f; }
+  .box.blue { background: #18202e; border: 1px solid #2a3d6b; }
+  .up { color: #4cd97b; } .down { color: #ff6b6b; } .gold { color: #ffd700; }
+  .mono { font-family: Consolas, monospace; }
+  .tw { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+  .tw table.wide { min-width: 1080px; }
+  .tw table.wide td, .tw table.wide th { white-space: nowrap; }
+  table { width: 100%; border-collapse: collapse; font-size: 1rem; }
+  th { background: #232838; color: #ffd700; padding: 12px 10px; text-align: left; font-size: 1rem; white-space: nowrap; }
+  td { padding: 12px 10px; border-bottom: 1px solid #2a2e3d; font-size: 1rem; }
+  tbody tr:nth-child(even) td { background: #1a1e2c; }
+  table.kv td:first-child { color: #ffd9a0; }
+  @media (min-width: 641px) {
+    table.kv td:first-child, table.kv td:nth-child(2) { white-space: nowrap; }
+  }
+  .ft { margin-top: 44px; padding-top: 20px; border-top: 1px solid #2a2e3d; font-size: 1rem; color: #8a93ab; text-align: center; }
+  .note { font-size: 1rem; color: #9aa3bd; margin: 10px 0; }
+  @media (max-width: 640px) {
+    html { font-size: 26px; }
+    body { padding: 18px 14px 60px; }
+    h1 { font-size: 1.3rem; }
+    .tw { overflow-x: visible; }
+    .tw table.wide { min-width: 0; }
+    .tw table, .tw thead, .tw tbody, .tw tr, .tw td { display: block; width: 100%; }
+    .tw thead { display: none; }
+    .tw tr { background: #1e2231; border: 1px solid #2f3448; border-radius: 12px; padding: 12px 14px; margin-bottom: 14px; }
+    .tw td { border-bottom: none; padding: 4px 0; font-size: 1rem; }
+    .tw td::before { content: attr(data-label); display: block; font-size: 1rem; color: #8a93ab; line-height: 1.4; }
+    .tw tbody tr:nth-child(even) td { background: transparent; }
+    .cards { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<div class="hd">
+  <h1>📊 697 首程控股 每日朝早報告</h1>
+  <div class="ticker">0697.HK · 首程控股</div>
+  <div class="sub">📅 報告日期：12月7日（星期一）· 分析交易日：12月4日（星期五）</div>
+  <div class="badge">🔒 私人版 · v6 系統 · 生成 2026-12-07 08:33</div>
+</div>
+
+<p class="note">📌 週末（12月5–6日）休市，所以本報告分析嘅「昨日」＝<b>最後交易日 12月4日（星期五）</b>；今日 12月7日（星期一）09:30 開市。</p>
+
+<div class="box gold">
+  <b>一句總結：</b>12月4日 <b>跳空高開 $1.270</b>，10:03 一筆 <b>275 萬股</b>推上全日最高 $1.290（日高價 $1.295），
+  但高位只守到 11:00 就回落，午後最低見 $1.245，最後收市競價 114 萬股拉返上 <b>$1.265</b>（+0.40%）。
+  全日高低差<b>剛剛好 $0.050</b>（3.97%），成交 <b>1,904.8 萬股</b>（+84.8%）＝<b>放量、但係衝高回落</b>；
+  同日恒指 -1.17%、優必選 -7.22%、越疆 -4.53%，697 自己收升 —— <b>相對強勢，但絕對價只係企喺區間中軸</b>。
+  定性：<b>「上午一次過換手（59% 成交喺上午）、下午冇人做嘢」嘅高開低走十字星</b>。
+</div>
+
+<h2>📌 昨日快照（12月4日）</h2>
+<div class="cards">
+  <div class="card"><div class="lb">開市</div><div class="v flat">$1.270</div><div class="sm">跳空高開（前收 $1.260）</div></div>
+  <div class="card"><div class="lb">全日最高</div><div class="v up">$1.295</div><div class="sm">10:03 一分鐘 275 萬股 · 距前收 +2.78%</div></div>
+  <div class="card"><div class="lb">全日最低</div><div class="v down">$1.245</div><div class="sm">14:20 前後 · 距前收 -1.19%</div></div>
+  <div class="card"><div class="lb">收市</div><div class="v up">$1.265</div><div class="sm">16:08 競價 114 萬股 · +0.40%</div></div>
+  <div class="card"><div class="lb">全日升跌</div><div class="v up">+0.005</div><div class="sm">vs 前收 $1.260</div></div>
+  <div class="card"><div class="lb">振幅</div><div class="v flat">$0.050</div><div class="sm">3.97% ＝ 警報門檻 100%</div></div>
+  <div class="card"><div class="lb">成交股數</div><div class="v">19,048,000</div><div class="sm">較上日 +84.8%（1.85 倍）</div></div>
+  <div class="card"><div class="lb">VWAP</div><div class="v">$1.2724</div><div class="sm">收市低過 VWAP -0.58%</div></div>
+</div>
+<p class="note">振幅說明：全日高低差 $0.050 啱啱好等於 ±$0.05 嘅警報門檻，但因為<b>全日高低都係由 $1.270 開市價計向外 2 格</b>（+$0.020／-$0.020），
+而警報係同<b>前收市 $1.260</b> 比，最高只 +$0.035、最低只 -$0.015，所以<b>一條警報都冇觸發</b>——下面會詳細拆。</p>
+
+<h2>🚨 ±$0.05 波動警報（12月4日）</h2>
+<div class="box green">
+  ✅ <b>12月4日 全日 0 條 ±$0.05 警報</b>（price_alerts.csv 當日 0 條記錄）。<br>
+  📌 <b>單筆跳動：</b>相鄰兩分鐘最大變動只 <b>$0.015</b>（11:30 $1.260 → 11:31 $1.275），係門檻嘅 30%。<br>
+  📌 <b>對前收市計：</b>最高 $1.295 ＝ +2.78%、最低 $1.245 ＝ -1.19% —— <b>兩邊都唔夠 $0.050</b>。<br>
+  📌 <b>ZigZag 累計（基準＝開市 $1.270）：</b>向上最多 <b>+0.020</b>（$1.290，10:03）、向下最多 <b>-0.020</b>（$1.250，13:31）
+  → 兩邊都係門檻嘅 40%，所以 0 次。<br>
+  ⚠️ <b>「0 次」要講清係邊種 0：</b>唔係斷流 —— 當日 price_detail.csv 有 <b>240 條</b>記錄、每 2 分鐘一次、
+  <b>日內最大間隔 &lt; 10 分鐘（零斷流）</b>，騰訊分鐘 K 線 332 條亦完整。所以「冇警報」係因為<b>即日波幅集中喺開市價附近</b>，唔係數據缺失。
+</div>
+<p class="note"><b>最近六個交易日警報紀錄（price_alerts.csv，累計 26 條）</b></p>
+<div class="tw"><table class=""><thead><tr><th>日期</th><th>時間</th><th>價格</th><th>幅度／方向</th></tr></thead><tbody><tr><td data-label="日期">11月27日</td><td data-label="時間">13:54</td><td data-label="價格">$1.200</td><td data-label="幅度／方向"><span class="up">+$0.060 ⬆ 升</span>（距前收 $1.140）</td></tr><tr><td data-label="日期">11月30日</td><td data-label="時間">15:04</td><td data-label="價格">$1.250</td><td data-label="幅度／方向"><span class="up">+$0.050 ⬆ 升</span>（距前收 $1.200）</td></tr><tr><td data-label="日期">12月01日</td><td data-label="時間">10:06</td><td data-label="價格">$1.230</td><td data-label="幅度／方向"><span class="down">-$0.050 ⬇ 跌</span>（距前收 $1.280）</td></tr><tr><td data-label="日期">12月02–04日</td><td data-label="時間">—</td><td data-label="價格">—</td><td data-label="幅度／方向"><span class="gold">0 條 · 連續三個交易日無觸發警報</span></td></tr></tbody></table></div>
+
+<h2>⏱️ 時段結構（騰訊 1 分鐘 K 線重建，331 條＋16:08 競價）</h2>
+<div class="tw"><table class="wide"><thead><tr><th>時段</th><th>段開</th><th>段高</th><th>段低</th><th>段收</th><th>段內成交</th><th>佔全日</th></tr></thead><tbody><tr><td data-label="時段">早段 09:30–10:00</td><td data-label="段開">$1.270</td><td data-label="段高">$1.280</td><td data-label="段低">$1.260</td><td data-label="段收">$1.275</td><td data-label="段內成交">2,056,000</td><td data-label="佔全日">10.8%</td></tr><tr><td data-label="時段">上午中段 10:00–11:00</td><td data-label="段開">$1.275</td><td data-label="段高">$1.290</td><td data-label="段低">$1.260</td><td data-label="段收">$1.260</td><td data-label="段內成交">8,602,000</td><td data-label="佔全日">45.2%</td></tr><tr><td data-label="時段">上午末段 11:00–12:00</td><td data-label="段開">$1.260</td><td data-label="段高">$1.275</td><td data-label="段低">$1.255</td><td data-label="段收">$1.265</td><td data-label="段內成交">3,708,000</td><td data-label="佔全日">19.5%</td></tr><tr><td data-label="時段">午後初段 13:00–14:00</td><td data-label="段開">$1.265</td><td data-label="段高">$1.265</td><td data-label="段低">$1.250</td><td data-label="段收">$1.250</td><td data-label="段內成交">892,000</td><td data-label="佔全日">4.7%</td></tr><tr><td data-label="時段">午後中段 14:00–15:00</td><td data-label="段開">$1.250</td><td data-label="段高">$1.265</td><td data-label="段低">$1.250</td><td data-label="段收">$1.255</td><td data-label="段內成交">1,602,000</td><td data-label="佔全日">8.4%</td></tr><tr><td data-label="時段">尾段 15:00–16:00</td><td data-label="段開">$1.255</td><td data-label="段高">$1.260</td><td data-label="段低">$1.250</td><td data-label="段收">$1.255</td><td data-label="段內成交">1,048,000</td><td data-label="佔全日">5.5%</td></tr><tr><td data-label="時段">收市競價 16:08</td><td data-label="段開">$1.265</td><td data-label="段高">$1.265</td><td data-label="段低">$1.265</td><td data-label="段收">$1.265</td><td data-label="段內成交">1,140,000</td><td data-label="佔全日">6.0%</td></tr></tbody></table></div>
+<div class="box blue">
+  🔎 <b>結構好清楚：上午做完，下午冇事發生。</b><br>
+  ① 09:30–10:00 跳空高開 $1.270，全日最大一筆成交喺 10:03（275 萬股 @ $1.290），早段成交 2,056,000 股（10.8%）；<br>
+  ② <b>10:00–11:00 一段就做咗全日 45.2% 成交（8,602,000 股）</b>，價由 $1.275 衝到 $1.290 再跌返 $1.260 —— 即係「一衝即散」；<br>
+  ③ 11:00–12:00 反覆 $1.255–1.275，成交 3,708,000 股（19.5%）；<br>
+  ④ <b>13:00–16:00 三個鐘總共只有 3,542,000 股（18.6%）</b>，價喺 $1.250–1.265 磨；<br>
+  ⑤ 收市競價 1,140,000 股（6.0%）由 $1.255 拉上 $1.265。
+</div>
+<div class="box gold">
+  <b>兩個「反直覺」數字：</b><br>
+  ① 全日 <b>180／331 分鐘零成交</b>（54%）— 697 平時都咁疏，
+  所以價位好容易被一兩筆大手推動，唔好單憑個別分鐘嘅價判強弱；<br>
+  ② 全日最大三筆分鐘成交：10:03 2,754,000 股 @ $1.290、11:35 900,000 股 @ $1.260、10:02 846,000 股 @ $1.285 — <b>兩筆喺 $1.285–1.290（升方向）、一筆喺 $1.260</b>，
+  即上午嘅大手係「推高」性質，但推完之後 11:00 已經跌返落嚟，<b>冇接力買盤</b>。呢個就係「放量但唔升」嘅具體證據。
+</div>
+
+<h2>📈 全日走勢關鍵點</h2>
+<div class="tw"><table class=""><thead><tr><th>時間</th><th>成交價（分鐘收市）</th><th>備註</th></tr></thead><tbody><tr><td data-label="時間"><span style="white-space:nowrap">09:30</span></td><td data-label="成交價（分鐘收市）">$1.270</td><td data-label="備註"><b>跳空高開 $1.270</b>（前收 $1.260）— 首分鐘成交 234,000 股</td></tr><tr><td data-label="時間"><span style="white-space:nowrap">09:31</span></td><td data-label="成交價（分鐘收市）">$1.260</td><td data-label="備註">即刻回落到 $1.260（40,000 股），即開市高位冇人接</td></tr><tr><td data-label="時間"><span style="white-space:nowrap">10:00</span></td><td data-label="成交價（分鐘收市）">$1.275</td><td data-label="備註">上午前半段企 $1.265–1.275</td></tr><tr><td data-label="時間"><span style="white-space:nowrap">10:02</span></td><td data-label="成交價（分鐘收市）">$1.285</td><td data-label="備註">846,000 股推上一格 — 開始有真金白銀入場</td></tr><tr><td data-label="時間"><span style="white-space:nowrap">10:03</span></td><td data-label="成交價（分鐘收市）">$1.290</td><td data-label="備註"><b>2,754,000 股 @ $1.290</b> ＝ 全日最大單分鐘成交（佔全日 14.5%），亦係分鐘收市最高</td></tr><tr><td data-label="時間"><span style="white-space:nowrap">10:30</span></td><td data-label="成交價（分鐘收市）">$1.280</td><td data-label="備註">高位橫行，成交轉疏（每分鐘 0 股）</td></tr><tr><td data-label="時間"><span style="white-space:nowrap">11:00</span></td><td data-label="成交價（分鐘收市）">$1.260</td><td data-label="備註">回落到 $1.260 — 上午高位 $1.290 只守到約 40 分鐘</td></tr><tr><td data-label="時間"><span style="white-space:nowrap">11:30</span></td><td data-label="成交價（分鐘收市）">$1.260</td><td data-label="備註">472,000 股成交，價仍 $1.260</td></tr><tr><td data-label="時間"><span style="white-space:nowrap">11:35</span></td><td data-label="成交價（分鐘收市）">$1.260</td><td data-label="備註">900,000 股同價成交 — 大手換手，價唔動</td></tr><tr><td data-label="時間"><span style="white-space:nowrap">12:00</span></td><td data-label="成交價（分鐘收市）">$1.265</td><td data-label="備註">午收 $1.265（236,000 股）</td></tr><tr><td data-label="時間"><span style="white-space:nowrap">13:31</span></td><td data-label="成交價（分鐘收市）">$1.250</td><td data-label="備註"><b>分鐘收市最低 $1.250</b>（該分鐘只有 2,000 股）— 全日低位區</td></tr><tr><td data-label="時間"><span style="white-space:nowrap">14:10</span></td><td data-label="成交價（分鐘收市）">$1.265</td><td data-label="備註">572,000 股反彈上 $1.265</td></tr><tr><td data-label="時間"><span style="white-space:nowrap">14:45</span></td><td data-label="成交價（分鐘收市）">$1.260</td><td data-label="備註">午後全程窄幅 $1.250–1.265，成交極疏</td></tr><tr><td data-label="時間"><span style="white-space:nowrap">15:54</span></td><td data-label="成交價（分鐘收市）">$1.260</td><td data-label="備註">676,000 股尾段大手，價仍 $1.260</td></tr><tr><td data-label="時間"><span style="white-space:nowrap">15:59</span></td><td data-label="成交價（分鐘收市）">$1.255</td><td data-label="備註">連續交易時段收 $1.255（尾段回軟一格）</td></tr><tr><td data-label="時間"><span style="white-space:nowrap">16:08</span></td><td data-label="成交價（分鐘收市）">$1.265</td><td data-label="備註"><b>收市競價 1,140,000 股 @ $1.265</b>（比 15:59 高一格，佔全日 6.0%）</td></tr></tbody></table></div>
+<p class="note">＋ 加一句：全日最高價 $1.295 只係盤中一閃（分鐘收市最高 $1.290），最低 $1.245 亦只係一筆過（分鐘收市最低 $1.250）。
+即係<b>兩邊極端都唔係「成交出嚟嘅價」</b>，真正有成交支撐嘅區間係 <b>$1.250–$1.290</b>。</p>
+
+<h2>💰 12月4日 公司回購（HKEXnews 一手 PDF 核實）</h2>
+<div class="tw"><table class="kv"><thead><tr><th>項目</th><th>數值</th><th>說明</th></tr></thead><tbody><tr><td data-label="項目">購回股數</td><td data-label="數值">1,336,000 股</td><td data-label="說明">佔當日成交 7.0%（1,336,000 / 19,048,000 股）</td></tr><tr><td data-label="項目">購回價區間</td><td data-label="數值">$1.26 – $1.27</td><td data-label="說明">只覆蓋全日區間 $1.245–$1.295 嘅中段 —— <b>冇喺 $1.245–1.25 低位接，亦冇追 $1.29 高位</b></td></tr><tr><td data-label="項目">每股平均價</td><td data-label="數值">$1.2679</td><td data-label="說明">高過收市 $1.265（+0.23%）→ <b>買得貴過收市價</b>，同 12月3日（均價低過收市）相反</td></tr><tr><td data-label="項目">付出總額</td><td data-label="數值">HK$1,693,929</td><td data-label="說明">一手來源：2026-12-04 17:47 翌日披露報表 PDF（格隆匯、新浪同日轉載：169.39 萬港元）</td></tr><tr><td data-label="項目">累計購回</td><td data-label="數值">321,108,000 股</td><td data-label="說明">佔購回授權 3.919%（授權上限 819,356,316 股）｜12/03 嘅 319,772,000 ＋ 今日 1,336,000 ＝ 對得上</td></tr><tr><td data-label="項目">已發行股份</td><td data-label="數值">7,872,455,161 股</td><td data-label="說明">購回前 7,873,791,161 股（不包括庫存股份）</td></tr><tr><td data-label="項目">庫存股份</td><td data-label="數值">527,422,000 股</td><td data-label="說明">佔已發行總數 8,399,877,161 股嘅 6.28%（購回前 526,086,000 股）</td></tr><tr><td data-label="項目">暫止期</td><td data-label="數值">至 2027-01-03</td><td data-label="說明">每次購回後 30 日內不可發新股／出售庫存股份（比 12/03 嗰份順延一日）</td></tr></tbody></table></div>
+<div class="box blue">
+  📌 <b>近 6 個交易日回購序列（股）：</b>11-27 300,000 → 11-30 200,000 → 12-01 3,428,000 → 12-02 1,250,000 → 12-03 1,000,000 → 12-04 1,336,000<br>
+  → 節奏仍然係<b>「跌得急就大手、價企穩就細手」</b>：12/01 跌 3.5% 買 342.8 萬股；之後 12/02–12/04 價企穩，買 125 萬 → 100 萬 → 133.6 萬股。
+  回購佔成交比例由 12/03 嘅 9.7% 跌到 12/04 嘅 <b>7.0%</b> —— 成交放大、回購比例自然攤薄，屬正常。
+</div>
+<div class="box gold">
+  ⚠️ <b>一個要留意嘅細節：</b>12/04 回購價區間 <b>$1.26–1.27</b>，完全冇覆蓋下午 $1.245–1.250 嘅低位。
+  兩種讀法（我唔會斷定邊個對）：<br>
+  ① <b>紀律性買盤：</b>公司有價格上限，唔肯喺自己認為唔夠平以外嘅價追，所以 $1.29 冇追、$1.25 亦冇特別加碼；<br>
+  ② <b>被動性買盤：</b>回購只係按程序喺指定價位掛，下午跌得急嗰陣買盤縮，所以接唔到 $1.245。<br>
+  👉 驗證方法：睇今日（12/07）回購區間。若今日低位 $1.24 附近而回購區間<b>下移到 $1.24–1.25</b>，即代表公司願意喺低位加碼（利好）；若價跌而回購股數縮到 80 萬股以下，就要當心。
+</div>
+<div class="box blue">
+  🏛️ <b>HKEXnews 公告（12月5日–12月7日開市前）：</b>共 <b>0 條</b>新公告；12/04 17:47 嘅翌日披露報表已計入上面。
+  → 即係<b>今日開市前冇新消息</b>，12/04 嘅走勢純粹係技術／資金性質。
+</div>
+
+<h2>📊 最近 8 個交易日趨勢</h2>
+<div class="tw"><table class="wide"><thead><tr><th>日期</th><th>開市</th><th>收市</th><th>與前日比</th><th>成交股數</th></tr></thead><tbody><tr><td data-label="日期">11月25日</td><td data-label="開市">$1.140</td><td data-label="收市">$1.125</td><td data-label="與前日比">— 基期</td><td data-label="成交股數">14,742,000</td></tr><tr><td data-label="日期">11月26日</td><td data-label="開市">$1.135</td><td data-label="收市">$1.140</td><td data-label="與前日比"><span class="up">+0.015 ▲</span></td><td data-label="成交股數">9,807,200</td></tr><tr><td data-label="日期">11月27日</td><td data-label="開市">$1.140</td><td data-label="收市">$1.200</td><td data-label="與前日比"><span class="up">+0.060 ▲</span></td><td data-label="成交股數">24,796,400</td></tr><tr><td data-label="日期">11月30日</td><td data-label="開市">$1.220</td><td data-label="收市">$1.280</td><td data-label="與前日比"><span class="up">+0.080 ▲</span></td><td data-label="成交股數">32,343,400</td></tr><tr><td data-label="日期">12月1日</td><td data-label="開市">$1.265</td><td data-label="收市">$1.235</td><td data-label="與前日比"><span class="down">-0.045 ▼</span></td><td data-label="成交股數">14,980,000</td></tr><tr><td data-label="日期">12月2日</td><td data-label="開市">$1.235</td><td data-label="收市">$1.230</td><td data-label="與前日比"><span class="down">-0.005 ▼</span></td><td data-label="成交股數">15,348,400</td></tr><tr><td data-label="日期">12月3日</td><td data-label="開市">$1.230</td><td data-label="收市">$1.260</td><td data-label="與前日比"><span class="up">+0.030 ▲</span></td><td data-label="成交股數">10,308,000</td></tr><tr><td data-label="日期">12月4日</td><td data-label="開市">$1.270</td><td data-label="收市">$1.265</td><td data-label="與前日比"><span class="up">+0.005 ▲</span></td><td data-label="成交股數">19,048,000</td></tr></tbody></table></div>
+<div class="box blue">
+  💡 <b>讀法：</b>11/27–11/30 兩日急升 $0.140（+12.3%），12/01–12/02 回吐 $0.050，12/03 +$0.030、12/04 +$0.005。
+  以 11/27 收市 $1.200 起計，<b>5 個交易日累計 +5.42%</b>。<br>
+  → 形態上係「急升 → 兩日回吐 → 兩日橫行」。<b>關鍵係 12/04 冇跌穿 12/02 低位 $1.200</b>，升浪結構未破，
+  但 12/04 用 1.85 倍成交量都推唔穿 $1.295，代表 <b>$1.29–1.30 有實質沽壓</b>。
+</div>
+
+<h2>📅 近 5 個交易日 OHLCV（Yahoo 日線 ↔ 騰訊日線 完全一致）</h2>
+<div class="tw"><table class="wide"><thead><tr><th>日期</th><th>開市</th><th>最高</th><th>最低</th><th>收市</th><th>升跌（vs 前收）</th><th>振幅</th><th>成交股數</th></tr></thead><tbody><tr><td data-label="日期">11月30日</td><td data-label="開市">$1.220</td><td data-label="最高">$1.285</td><td data-label="最低">$1.190</td><td data-label="收市">$1.280</td><td data-label="升跌（vs 前收）"><span class="up">+0.080 (+6.67%)</span></td><td data-label="振幅">$0.095</td><td data-label="成交股數">32,343,400</td></tr><tr><td data-label="日期">12月1日</td><td data-label="開市">$1.265</td><td data-label="最高">$1.265</td><td data-label="最低">$1.230</td><td data-label="收市">$1.235</td><td data-label="升跌（vs 前收）"><span class="down">-0.045 (-3.52%)</span></td><td data-label="振幅">$0.035</td><td data-label="成交股數">14,980,000</td></tr><tr><td data-label="日期">12月2日</td><td data-label="開市">$1.235</td><td data-label="最高">$1.250</td><td data-label="最低">$1.200</td><td data-label="收市">$1.230</td><td data-label="升跌（vs 前收）"><span class="down">-0.005 (-0.40%)</span></td><td data-label="振幅">$0.050</td><td data-label="成交股數">15,348,400</td></tr><tr><td data-label="日期">12月3日</td><td data-label="開市">$1.230</td><td data-label="最高">$1.260</td><td data-label="最低">$1.225</td><td data-label="收市">$1.260</td><td data-label="升跌（vs 前收）"><span class="up">+0.030 (+2.44%)</span></td><td data-label="振幅">$0.035</td><td data-label="成交股數">10,308,000</td></tr><tr><td data-label="日期">12月4日</td><td data-label="開市">$1.270</td><td data-label="最高">$1.295</td><td data-label="最低">$1.245</td><td data-label="收市">$1.265</td><td data-label="升跌（vs 前收）"><span class="up">+0.005 (+0.40%)</span></td><td data-label="振幅">$0.050</td><td data-label="成交股數">19,048,000</td></tr></tbody></table></div>
+<p class="note">（8 欄較闊：桌面版可左右滑動表格，手機版會自動變卡片式。）</p>
+<p class="note">成交股數三源一致：Yahoo 19,048,000 ↔ 騰訊日線 19,048,000 ↔ 騰訊分鐘累計 19,048,000。
+（12/04 收市報表當時記錄 19,278,000，係 Yahoo 當晚未修正嘅數；今次已修正為 <b>19,048,000</b>，並同騰訊兩個口徑完全對上，故以 19,048,000 為準。）</p>
+
+<h2>📍 52 週位置</h2>
+<div class="tw"><table class="kv"><thead><tr><th>項目</th><th>數值</th><th>說明</th></tr></thead><tbody><tr><td data-label="項目">52 週最高</td><td data-label="數值">$2.430</td><td data-label="說明">2月23日（Yahoo 日線，實際成交價）</td></tr><tr><td data-label="項目">52 週最低</td><td data-label="數值">$1.080</td><td data-label="說明">11月23日（本輪跌浪底，回購最密期）</td></tr><tr><td data-label="項目">收市距高位</td><td data-label="數值">-47.9%</td><td data-label="說明">以 12月4日收市 $1.265 計</td></tr><tr><td data-label="項目">收市距低位</td><td data-label="數值">+17.1%</td><td data-label="說明">11月23日低位後 9 個交易日累計反彈幅度</td></tr><tr><td data-label="項目">區間位置</td><td data-label="數值">13.7%</td><td data-label="說明">0% ＝ 52 週低、100% ＝ 52 週高（仍喺區間下緣）</td></tr></tbody></table></div>
+
+<h2>🌍 外圍（週五美股收市，12月5日凌晨）</h2>
+<div class="tw"><table class=""><thead><tr><th>指數</th><th>收市</th><th>升跌</th><th>幅度</th></tr></thead><tbody><tr><td data-label="指數">納斯達克</td><td data-label="收市">24,186.78</td><td data-label="升跌">-586.24</td><td data-label="幅度"><span class="down">-2.37%</span></td></tr><tr><td data-label="指數">標普 500</td><td data-label="收市">7,297.07</td><td data-label="升跌">-108.91</td><td data-label="幅度"><span class="down">-1.47%</span></td></tr><tr><td data-label="指數">道瓊斯</td><td data-label="收市">50,760.79</td><td data-label="升跌">-396.08</td><td data-label="幅度"><span class="down">-0.77%</span></td></tr></tbody></table></div>
+<div class="box red">
+  🌃 納斯達克 <b>-2.37%</b>、標普 <b>-1.47%</b>、道指 <b>-0.77%</b>，而且納指<b>收近全日低位</b>（24,186.78 vs 日低 24,063.13）＝ 弱勢收市。
+  呢個係 12/04 港股收市<b>之後</b>發生嘅事，所以<b>未反映喺 697 嘅 $1.265 收市價</b>，對今日（12/07）開市係明確嘅<b>利淡外部條件</b>。<br>
+  ⚠️ 同時要記住：12/04 港股自己都已經跌（恒指 -1.17%、恒生科技 -1.38%），697 仍然收升 —— 即 697 有獨立買盤（回購＋宇樹概念），唔完全跟大市。
+  今日要睇嘅係：<b>呢啲獨立買盤頂唔頂得住美股嘅第二輪壓力。</b>
+</div>
+
+<h2>🔭 今日觀察（12月7日 開市前）</h2>
+<div class="box gold">
+  🧭 <b>關鍵位（由 12/04 走勢定）：</b><br>
+  · <b>上方阻力：</b>$1.265（12/04 收市，即今日一開就係分水嶺）→ <b>$1.270</b>（12/04 開市價）→
+  <b>$1.285–1.290</b>（12/04 上午高位密集區，275 萬股喺呢度成交）→ <b>$1.295</b>（12/04 日高，兩次上唔穿就係短期頂）<br>
+  · <b>下方支持：</b>$1.255（12/04 午後平台）→ <b>$1.245</b>（12/04 日低，第一條防線）→
+  <b>$1.235</b>（12/01 收市）→ <b>$1.230</b>（12/02 收市）→ <b>$1.200</b>（11/27 突破位＋12/02 插針低位，升浪最後防線）
+</div>
+<h3>三個情境 ＋ 我嘅判讀</h3>
+<div class="tw"><table class="kv"><thead><tr><th>情境</th><th>觸發條件</th><th>技術含義</th><th>我會點做</th></tr></thead><tbody><tr><td data-label="情境">① 低開守 $1.245（我認為最可能）</td><td data-label="觸發條件">開市 $1.245–1.255（跟美股跌），全日守住 $1.245，收 $1.250–1.265，成交 1,500–2,200 萬股</td><td data-label="技術含義">只係跟隨外圍調整，12/04 高位套牢盤未算失守，升浪結構保持</td><td data-label="我會點做">不動。$1.245 守住就當「外圍拖低、自己冇壞」；等回購價區間講嘢</td></tr><tr><td data-label="情境">② 跌穿 $1.245 收唔返</td><td data-label="觸發條件">跌穿 $1.245 並收喺 $1.235 以下，成交再放大</td><td data-label="技術含義">12/04 用 1.85 倍量衝 $1.295 失敗 ＝ 假突破；回購買盤頂唔住，短線轉弱</td><td data-label="我會點做">收市跌穿 $1.235 ＝ 我會減一半倉位，等 $1.200 再評估</td></tr><tr><td data-label="情境">③ 逆勢再上（少數）</td><td data-label="觸發條件">開 $1.26 以上，收 $1.275+，成交 &gt; 2,200 萬股</td><td data-label="技術含義">完全無視美股下跌 ＝ 有新增資金／回購加碼，$1.295 有機會再試</td><td data-label="我會點做">要有量先算數；縮量（&lt; 1,500 萬股）升上 $1.27 我唔會追</td></tr></tbody></table></div>
+<div class="box blue">
+  🔍 <b>我嘅建議（睇法＋原因）：短線<b>中性偏防守</b>，理由兩正兩負：</b><br>
+  ✅ <b>相對強勢係真嘅</b> — 12/04 恒指 -1.17%、恒生科技 -1.38%、優必選 -7.22%、越疆 -4.53%，697 收升 +0.40%，
+  而且係喺 1.85 倍成交量之下做到，唔似得單純「冇人賣所以唔跌」；<br>
+  ✅ <b>回購連續第 6 日、累計 3.21 億股（授權 3.919%）</b> — 每日都有實質買盤喺下面，係 697 同其他機器人股最大分別；<br>
+  ⚠️ <b>放量衝高失敗</b> — 1,904.8 萬股（+84.8%）推唔穿 $1.295，收市仲低過 VWAP $1.2724（-0.58%），
+  即係「高位有人派貨」，唔係「低位有人收貨」；<br>
+  ⚠️ <b>美股週五納指 -2.37% 且弱勢收市</b> — 今日港股大概率低開，$1.245 會第一時間受考驗。<br>
+  → <b>結論：今日重點唔係「買唔買」，係「$1.245 守唔守得住」。</b>守住 ＝ 12/04 只係消化；跌穿而回購同時縮手 ＝ 要認真減。
+</div>
+<div class="box red">
+  📌 <b>今日要特別留意三件事：</b><br>
+  ① <b>開市頭 30 分鐘嘅 $1.245</b> — 若一開已經跌穿並企唔返，代表 12/04 高位嘅貨全部要止蝕，會加劇下跌；<br>
+  ② <b>今晚 17:00 後嘅回購價區間</b> — 若跌到 $1.24 而回購價區間<b>下移</b>（例如 $1.23–1.24），係公司「趁低加碼」嘅利好訊號；若價跌而回購股數縮到 80 萬股以下，就要當心；<br>
+  ③ <b>機器人板塊連跌兩日後有冇止跌</b> — 優必選 12/04 -7.22%（主力淨流出 4,548 萬港元）、越疆 -4.53%，
+  697 嘅「宇樹概念」溢價靠板塊氣氛，板塊唔止跌，697 好難獨自升。
+</div>
+
+<h2>🩺 數據核實與系統狀態</h2>
+<div class="tw"><table class="kv"><thead><tr><th>檢查項</th><th>結果</th></tr></thead><tbody><tr><td data-label="檢查項">price_detail.csv</td><td data-label="結果">✅ 2026-12-04 共 240 條（09:00–16:58 每 2 分鐘 poll），日內最大間隔 &lt; 10 分鐘，<b>零斷流</b>。</td></tr><tr><td data-label="檢查項">分鐘 K 線（權威）</td><td data-label="結果">✅ 騰訊 gtimg 332 條（連續交易 331 ＋ 16:08 競價 1），零成交分鐘 180 個，累計成交 19,048,000 股 = 日線成交量（對得上）</td></tr><tr><td data-label="檢查項">⚠️ 本地檔已知缺陷</td><td data-label="結果">price_detail.csv 嘅 <b>volume 欄唔可信</b>：240 條之中 177 條係 0，而且 09:00–09:14 出現 1,031.2 萬股（＝前一交易日全日量嘅沿用值）。所以本報告成交量<b>一律用騰訊分鐘累計</b>，唔用該欄。</td></tr><tr><td data-label="檢查項">OHLC 兩源核對</td><td data-label="結果">✅ 開 1.270／高 1.295／低 1.245／收 1.265 — Yahoo 同騰訊四項完全相同</td></tr><tr><td data-label="檢查項">成交量三源</td><td data-label="結果">✅ Yahoo 19,048,000 ↔ 騰訊日線 19,048,000 ↔ 騰訊分鐘累計 19,048,000（三源完全一致；12/04 晚 Yahoo 曾報 19,278,000，已修正）</td></tr><tr><td data-label="檢查項">警報檔</td><td data-label="結果">✅ price_alerts.csv 當日 0 條；歷史累計 26 條，最後一條 12/01 10:06 -$0.050</td></tr><tr><td data-label="檢查項">公告</td><td data-label="結果">✅ HKEXnews API：12/04 17:47 翌日披露報表（1,336,000 股，PDF 原文已核）；12/05–12/07 開市前 0 條新公告</td></tr><tr><td data-label="檢查項">回購數字交叉核實</td><td data-label="結果">✅ 一手 PDF（1,336,000 股／$1.26–1.27／HK$1,693,929.33／累計 321,108,000 股）↔ 格隆匯、新浪、Moomoo 轉載全部一致</td></tr><tr><td data-label="檢查項">港股收市快照</td><td data-label="結果">✅ 騰訊 qt（12/04 16:08）：697 $1.265（+0.40%）｜恒指 22,272.52（-1.17%）｜國指 7,459.12（-0.97%）｜恒生科技 3,469.14（-1.38%）｜優必選 $58.450（-7.22%）｜越疆 $15.810（-4.53%）</td></tr><tr><td data-label="檢查項">美股（12/04 收）</td><td data-label="結果">✅ Yahoo Finance ↔ 騰訊美股報價兩源完全一致：納指 24,186.78（-2.37%）｜標普 7,297.07（-1.47%）｜道指 50,760.79（-0.77%）</td></tr></tbody></table></div>
+
+<h2>⚠️ 免責與口徑</h2>
+<div class="box red">
+  · 本報告為<b>數據紀錄與觀察</b>，唔構成投資建議；所有價位係技術參考，唔保證會到。<br>
+  · 價格：騰訊 gtimg 分鐘／日線（權威）＋ Yahoo 日線（未復權實際成交價）交叉核實；公告：HKEXnews 一手 PDF。<br>
+  · 本報告係<b>朝早版</b>：重點放喺「12/04 全日結構＋今日開市前觀察」，唔重覆 12/04 收市報表嘅逐段敘述；
+  12/04 收市詳版已於 12/04 晚單獨交付。<br>
+  · 「昨日」＝最後交易日 12月4日（星期五），因 12月5–6日 週末休市。
+</div>
+
+<div class="ft">
+  由 無虛（mo mo）生成 · 2026-12-07 08:33 · 697 每日朝早報告 v6<br>
+  數據源：騰訊 gtimg（分鐘／日線）· Yahoo Finance（日線／美股交叉核實）· HKEXnews（一手公告 PDF）· 本地 price_detail.csv<br>
+  📁 檔案：daily-697-2026-12-07.html
+</div>
+
+</body>
+</html>
