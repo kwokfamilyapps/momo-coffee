@@ -56,14 +56,14 @@ footer { margin-top:34px; font-size:.68rem; color:#6c7a70; text-align:center; }
 <div class="top">
   <span class="badge">🔒 私人版 · 午盤報表</span>
   <h1>📊 697 首程控股（0697.HK）</h1>
-  <div class="sub">2026年12月08日（星期二） · 上午收市 12:00 · 報告生成 17:37<br>
+  <div class="sub">2026年12月08日（星期二） · 上午收市 12:00 · 報告生成 17:39<br>
   數據源：騰訊 gtimg 1 分鐘 bar（上午 151 條）＋ 騰訊／Yahoo 日線雙源核對 ＋ 本地逐筆 tick。</div>
 </div>
 
 <div class="box warn">
   ⏱️ <b>准時性說明（老實講，唔扮准時）</b>：本「午盤報表」job 原定 <b>13:00</b> 執行，但 Hermes Gateway
   喺 <b>2026-12-08 11:00</b> 離線（unclean exit，gateway 日誌 last_heartbeat 11:00:48），到
-  <b>17:33</b> 才重啟 → 13:00 嗰次完全冇 dispatch，呢份係 17:33 catch-up 補跑（生成 17:37）。<br>
+  <b>17:33</b> 才重啟 → 13:00 嗰次完全冇 dispatch，呢份係 17:33 catch-up 補跑（生成 17:39）。<br>
   影響：<b>上午 09:30–12:00 數據完整</b>（騰訊分鐘 bar 151 條齊、開／高／低／收全部有），
   但本地逐筆 poll／tick 喺 11:00 之後斷流（下面「數據完整性」有斷檔數字）；
   下午同收市數字只屬「生成一刻」狀態，<b>唔計入</b> 12:00 cutoff 統計。
@@ -140,7 +140,7 @@ footer { margin-top:34px; font-size:.68rem; color:#6c7a70; text-align:center; }
 </div>
 
 <h2>📰 官方公告（HKEXnews 一手核實）</h2>
-<div class='box'>✅ <b>今日（12/08）截至 17:37 未見新公告</b> —— 回購報表一般收市後約 17:00 才刊出，所以「今日未見」<b>唔等於</b>「今日冇回購」。<br>📄 <b>2026-12-07 17:24</b> 翌日披露報表 <a href='https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1207/2026120700898_c.pdf' style='color:#2471a3'>PDF</a><br>📄 <b>2026-12-04 17:47</b> 翌日披露報表 <a href='https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120401469_c.pdf' style='color:#2471a3'>PDF</a><br>📄 <b>2026-12-03 17:17</b> 翌日披露報表 <a href='https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1203/2026120301337_c.pdf' style='color:#2471a3'>PDF</a><br><br>⚠️ <b>待核實：</b>「翌日披露報表」= 股份購回，但要準確讀出「回購股數／價位／總額」需要 PDF 文字抽取。本機<b>冇安裝任何 PDF 庫</b>（pypdf／PyPDF2／fitz／pdfminer 全部缺；pdftotext 亦冇），而呢批公告 PDF 內含字型子集（/Font 存在、無 /Image，即係有文字層但需要 CMap 解碼），所以本報告<b>只確認標題、時間同連結</b>，唔引用未核實嘅回購數字。如需準確數字，可以批准安裝 pypdf（pip，一次性），或者我用 OCR 影像流程處理。</div>
+<div class='box'>✅ <b>今日（12/08）截至 17:39 未見新公告</b> —— 回購報表一般收市後約 17:00 才刊出，所以「今日未見」<b>唔等於</b>「今日冇回購」。<br>📄 <b>2026-12-07 17:24</b> 翌日披露報表 <a href='https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1207/2026120700898_c.pdf' style='color:#2471a3'>PDF</a><br>📄 <b>2026-12-04 17:47</b> 翌日披露報表 <a href='https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120401469_c.pdf' style='color:#2471a3'>PDF</a><br>📄 <b>2026-12-03 17:17</b> 翌日披露報表 <a href='https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1203/2026120301337_c.pdf' style='color:#2471a3'>PDF</a><br><br>ℹ️ <b>回購數字未抽取：</b>「翌日披露報表」= 股份購回，本報告<b>只確認標題、時間同 PDF 連結</b>，唔引用未核實嘅回購股數／均價。中文版 PDF 用 CID 字型（無 /ToUnicode）抽唔到字，要做嘅話走<b>英文版 PDF 零安裝解析</b>（zlib 解 stream ＋ Tj 文字）；有需要可以出回購明細。</div>
 
 <h2>🔍 數據完整性核實</h2>
 <div class="box">
@@ -160,7 +160,7 @@ footer { margin-top:34px; font-size:.68rem; color:#6c7a70; text-align:center; }
 </div>
 
 <footer>
-由 無虛（mo mo）生成 · 2026-12-08 17:37 · 數據源：騰訊 gtimg 1 分鐘 bar／日線（權威）
+由 無虛（mo mo）生成 · 2026-12-08 17:39 · 數據源：騰訊 gtimg 1 分鐘 bar／日線（權威）
 + Yahoo Finance（交叉核實）+ 本地 price_detail.csv／697_tick_prices.csv + HKEXnews 公告 + 騰訊即市 quote（同業對比）
 · 僅供參考，非投資建議<br>
 © 2026年12月08日（星期二）
