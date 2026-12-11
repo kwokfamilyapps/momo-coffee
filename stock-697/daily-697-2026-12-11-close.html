@@ -51,7 +51,7 @@ footer { margin-top:34px; font-size:.68rem; color:#6c7a70; text-align:center; }
 <div class="top">
   <div class="badge">🔒 私人版 · 收盤報表 · 全日數據</div>
   <h1>📊 697 首程控股 <span style="font-size:.72rem;opacity:.85">0697.HK</span></h1>
-  <div class="sub">📅 2026年12月11日（星期五） 全日收市｜生成時間 2026-12-11 20:08</div>
+  <div class="sub">📅 2026年12月11日（星期五） 全日收市｜生成時間 2026-12-11 20:09</div>
 </div>
 
 <h2>💰 今日關鍵數字</h2>
@@ -85,7 +85,7 @@ footer { margin-top:34px; font-size:.68rem; color:#6c7a70; text-align:center; }
 <h2>🎯 ±$0.05 三重捕捉</h2>
 <div class="cards">
   <div class="card"><div class="lbl">① 單筆跳動</div><div class="val">1 次</div>
-    <div class="sub">兩分鐘之間 ≥$0.050</div></div>
+    <div class="sub">price_alerts 記錄 · 最大分鐘跳動 $0.020</div></div>
   <div class="card"><div class="lbl">② 累計上落（ZigZag）</div><div class="val">1 次</div>
     <div class="sub">基準＝開市價 $1.265</div></div>
   <div class="card"><div class="lbl">③ 全日振幅</div><div class="val">$0.080</div>
@@ -117,7 +117,7 @@ footer { margin-top:34px; font-size:.68rem; color:#6c7a70; text-align:center; }
 </ul>
 </div>
 <div class='box'>✅ <b>今日本地收集鏈運作正常（同 12/10 停機日相反）</b>：逐筆 poll <b>240 條</b>（09:00:59–16:58:58，每 2 分鐘一次，最大斷檔 3 分鐘）、逐筆 tick <b>323 條</b>、price_alerts <b>1 條</b>。Hermes gateway 自 12/10 08:57 HKT 一直運行，<code>gateway-exit-diag.log</code> 今日<b>冇</b> new unclean exit（前一次 restart 係 12/10 08:57，已事後確認）。<br>所以今日嘅「<b>1 條 ±$0.05 警報</b>」係<b>真訊號</b>：16:04:58 $1.325 距前收市 $1.275 = <b>+$0.050（+3.9%）</b>；同時 ZigZag 由開市價 $1.265 計亦捕捉到 <b>1 次上升</b>（終點 $1.320，累計 +$0.060）→ <b>兩套獨立方法互證</b>，唔係單一來源誤報。（16:04 只係 poll 取樣時間，日內高位實際喺 15:53 已見 $1.325。）</div>
-<div class='box info'>⏰ <b>本報表由 20:00 收盤 job 執行（實際 9 分鐘後開始）</b>，數據已含 <b>16:08 收市競價 bar</b>（16:00 首次抓取只有到 15:45，已重跑 <code>collect_697_1min.py</code> 補回 143 條）。<br>公告 pipeline 亦已完成：<b>17:19</b> 翌日披露報表（回購）、<b>16:47 / 16:53</b> 第二期特別股息調整 + 更新版宣派公告，全部由 HKEXnews 英文版 PDF 直接抽取原始數字核對。</div>
+<div class='box info'>⏰ <b>本報表由 20:00 收盤 job 執行（實際 10 分鐘後開始）</b>，數據已含 <b>16:08 收市競價 bar</b>（16:00 首次抓取只有到 15:45，已重跑 <code>collect_697_1min.py</code> 補回 143 條）。<br>公告 pipeline 亦已完成：<b>17:19</b> 翌日披露報表（回購）、<b>16:47 / 16:53</b> 第二期特別股息調整 + 更新版宣派公告，全部由 HKEXnews 英文版 PDF 直接抽取原始數字核對。</div>
 
 <footer>資料來源：騰訊 gtimg 1 分鐘／日線、Yahoo Finance 日線（成交量、52 週）、
 HKEXnews 翌日披露報表（回購官方數字）、特別股息調整公告、本地 price_detail／tick／1min bar、騰訊 qt 大市快照。<br>
