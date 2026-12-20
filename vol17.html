@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>☕ 香港手沖咖啡店推介 Vol.17</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { font-size: 32px; }
+  @media (max-width: 480px) { html { font-size: 26px; } }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+    background: #f0e8d8;
+    color: #1a1a16;
+    line-height: 1.9;
+    padding: 0 0 60px 0;
+  }
+  .header {
+    background: linear-gradient(135deg, #3d2b1f, #6b4226);
+    color: #fff;
+    padding: 36px 20px 28px;
+    text-align: center;
+  }
+  .header h1 { font-family: Georgia, "Times New Roman", serif; font-size: 1.9rem; font-weight: 800; letter-spacing: 1px; }
+  .header .sub { font-size: 0.92rem; opacity: .85; margin-top: 6px; }
+  .header .date { font-size: 0.85rem; opacity: .7; margin-top: 4px; line-height: 1.6; }
+  .container { max-width: 680px; margin: 0 auto; padding: 16px; }
+  .intro {
+    background: #fff3e0;
+    border-radius: 14px;
+    padding: 20px 22px;
+    margin: 16px 0;
+    font-size: 0.9rem;
+    border-left: 6px solid #a6633c;
+    color: #4a3320;
+  }
+  .section-title {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: #3d2b1f;
+    margin: 30px 0 12px;
+    padding-bottom: 6px;
+    border-bottom: 4px solid #d4a373;
+  }
+  .card {
+    background: #fffdf9;
+    border-radius: 14px;
+    padding: 20px 22px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 10px rgba(61,43,31,.10);
+    border-left: 6px solid #d4a373;
+    position: relative;
+  }
+  .card h3 { font-family: Georgia, "Times New Roman", serif; font-size: 1.08rem; font-weight: 700; color: #3d2b1f; margin-bottom: 6px; }
+  .card h3 .new-badge {
+    display: inline-block;
+    font-size: 0.6rem;
+    background: #b5432f;
+    color: #fff;
+    padding: 2px 9px;
+    border-radius: 20px;
+    font-weight: 700;
+    vertical-align: middle;
+    margin-left: 6px;
+  }
+  .card .location { font-size: 0.85rem; color: #6f6459; margin-bottom: 10px; line-height: 1.7; }
+  .card .location span { color: #a6633c; font-weight: 700; }
+  .card .desc { font-size: 0.88rem; color: #3b3b36; line-height: 1.85; }
+  .card .tags { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; }
+  .card .tags span {
+    font-size: 0.78rem;
+    background: #f3e8d8;
+    color: #6b4226;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+  }
+  .tip-box {
+    background: #efe6d8;
+    border-radius: 14px;
+    padding: 18px 22px;
+    margin: 20px 0;
+    font-size: 0.87rem;
+    color: #4a3320;
+    border-left: 6px solid #2d5a3d;
+    line-height: 1.85;
+  }
+
+  .combo-box { margin-top: 14px; text-align: center; }
+  .combo-box summary {
+    cursor: pointer; display: inline-block; user-select: none;
+    color: #fff; background: rgba(255,255,255,.14);
+    border: 1px solid rgba(255,255,255,.35);
+    padding: 10px 24px; border-radius: 24px;
+    font-size: 0.8rem; font-weight: 600; letter-spacing: .5px;
+    transition: background .2s;
+  }
+  .combo-box summary:hover { background: rgba(255,255,255,.28); }
+  .combo-box[open] summary { background: #d4a373; color: #3d2b1f; border-color: #d4a373; }
+  .combo-hint { font-size: 0.7rem; color: rgba(255,255,255,.82); margin: 10px 0 4px; letter-spacing: .5px; }
+  .combo-list { margin-top: 10px; display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; }
+  .combo-list a, .combo-list .active {
+    color: #3d2b1f; background: #f0ebe4; text-decoration: none;
+    padding: 8px 16px; border-radius: 20px; font-size: 0.8rem; font-weight: 600;
+    display: inline-block;
+  }
+  .combo-list a:hover { background: #d4a373; color: #fff; }
+  .combo-list .active { background: #d4a373; color: #fff; }
+
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>☕ 香港手沖咖啡店推介</h1>
+  <div class="sub">Vol.17 — Ming &amp; Friends 私心精選 — 2026年12月</div>
+  <div class="date">十二月號（三）• 堅道桑拿＋手沖 + 利園紅色新址 + 西九滙搬遷 + 觀塘工廈 + 屯門預約制 + 元朗後巷</div>
+  <details class="combo-box">
+    <summary>📚 全部期數（17期）<br>點擊可重溫</summary>
+    <div class="combo-hint">👆 點擊可重溫 Vol.1-17</div>
+    <div class="combo-list">
+      <a href="https://kwokfamilyapps.github.io/momo-coffee/vol1.html">Vol.1 · 2026年7月</a>
+      <a href="https://kwokfamilyapps.github.io/momo-coffee/vol2.html">Vol.2 · 2026年7月</a>
+      <a href="https://kwokfamilyapps.github.io/momo-coffee/vol3.html">Vol.3 · 2026年7月</a>
+      <a href="https://kwokfamilyapps.github.io/momo-coffee/vol4.html">Vol.4 · 2026年8月</a>
+      <a href="https://kwokfamilyapps.github.io/momo-coffee/vol5.html">Vol.5 · 2026年8月</a>
+      <a href="https://kwokfamilyapps.github.io/momo-coffee/vol6.html">Vol.6 · 2026年8月</a>
+      <a href="https://kwokfamilyapps.github.io/momo-coffee/vol7.html">Vol.7 · 2026年8月</a>
+      <a href="https://kwokfamilyapps.github.io/momo-coffee/vol8.html">Vol.8 · 2026年8月</a>
+      <a href="https://kwokfamilyapps.github.io/momo-coffee/vol9.html">Vol.9 · 2026年9月</a>
+      <a href="https://kwokfamilyapps.github.io/momo-coffee/vol10.html">Vol.10 · 2026年10月</a>
+      <a href="https://kwokfamilyapps.github.io/momo-coffee/vol11.html">Vol.11 · 2026年11月</a>
+      <a href="https://kwokfamilyapps.github.io/momo-coffee/vol12.html">Vol.12 · 2026年11月</a>
+      <a href="https://kwokfamilyapps.github.io/momo-coffee/vol13.html">Vol.13 · 2026年11月</a>
+      <a href="https://kwokfamilyapps.github.io/momo-coffee/vol14.html">Vol.14 · 2026年11月</a>
+      <a href="https://kwokfamilyapps.github.io/momo-coffee/vol15.html">Vol.15 · 2026年12月</a>
+      <a href="https://kwokfamilyapps.github.io/momo-coffee/vol16.html">Vol.16 · 2026年12月</a>
+      <span class="active">Vol.17 · 2026年12月</span>
+    </div>
+  </details>
+</div>
+<div class="container">
+
+<div class="intro">
+  <strong>☕ 編者的話：</strong><br>
+  今期主題係 <strong>「三個新地址 + 三個新上榜」</strong> —— 呢期六間，一半係今年內開幕或者搬遷嘅新址，一半係 2026 年先入手沖地圖嘅新面孔：<br><br>
+  🧖 <strong>Kinship（中環堅道）</strong>：2026 年 9 月 21 日開幕嘅「冷熱交替療法 + 精品咖啡」俱樂部，手沖 $65–75、用 Moonway 豆，可以焗完桑拿再飲；<br>
+  🔴 <strong>April Coffee Lab（銅鑼灣利園二期）</strong>：11 月 19 日 soft opening，由西營盤搬入商場，手沖 $70（Rwanda Bugoyi Natural）；<br>
+  🏬 <strong>Craft Coffee Roaster（大角咀西九滙）</strong>：今年 1 月由大角咀道搬入商場，地方大咗、光猛咗，手沖主打、自家烘焙；<br>
+  🏢 <strong>Handrip Coffee（觀塘駱駝漆）</strong>：工廈 3 樓 E2 室，自家烘焙 + 手沖班 + 啡聚，要 Whatsapp 問路；<br>
+  📵 <strong>淺嚐 Sip Coffee（屯門井財街）</strong>：只賣咖啡、冇 Wi-Fi、冇食物，$150–220 一位、<strong>預約制一次只招待一組客</strong>；<br>
+  🌇 <strong>The Way Coffee（元朗後巷）</strong>：手沖 $62–90 用 AeroLab 豆，順便食個葡式三文治。<br><br>
+  <strong>📌 每期 6 間，逐間 fact check。今期最緊要記住：淺嚐要預約（唔預約摸門釘）、Handrip 係樓上舖（要問路）、April Coffee Lab 收市時間官方未公布（去前睇 IG）。所有「未公布／各來源唔一致」嘅資料我照實寫，唔會幫你揀一個當真 😊</strong>
+</div>
+
+<!-- ===== SECTION: 港島 ===== -->
+<div class="section-title">🏙️ 港島區 — 堅道桑拿之後飲手沖 x 利園紅色新址</div>
+
+<div class="card">
+  <h3>Kinship<span class="new-badge">桑拿+手沖</span></h3>
+  <div class="location">📍 <span>中環</span> 堅道 88 號 Shop A-C（港鐵香港站步行約 15 分鐘；由中環街市行人扶手電梯直上堅道，轉右即見）</div>
+  <div class="desc">
+    <strong>2026 年 9 月 21 日開幕 —— 一間「精品咖啡 × 冷熱交替療法」嘅 social wellness club</strong> — 官方一句話講清定位：<em>「a contrast therapy and recovery space at 88 Caine Road」</em>，有桑拿、冰浴、熱水池、高壓氧艙（HBOT），再加一個 café。品牌口號係 <strong>「earn the quiet」</strong>；IG bio 寫 sauna · cold plunge · breath · HBOT＋<strong>walk in, 8am-9pm</strong>（即係唔使預約都可以入去）。<br><br>
+    ☕ <strong>手沖資料（手沖地圖 2026 年 11 月核實，店主已認證）</strong>：<br>
+    • 手沖 <strong>$65–75 一杯</strong>（按豆定價，豆款常換）<br>
+    • 現時用豆 <strong>Moonway Coffee</strong>（本地烘焙）<br>
+    • 器具 <strong>V60 + Hario Switch</strong>；風格<strong>甜感平衡、厚身，淺焙至中焙</strong><br>
+    • 有<strong>手沖品鑑套餐</strong>（tasting flight）<br>
+    店主自己寫嘅沖煮理念：「清晰柔和嘅日常咖啡，合理價錢做出合理嘅味道」。<br><br>
+    🛋️ <strong>環境</strong>：10–30 個座位、可開電腦、有 Wi-Fi 同插蘇、寵物友善、有戶外座位、有輕食／正餐；<strong>唔使預約、冇限時、一人一個 item</strong>。付款方式極齊（現金／八達通／信用卡／Apple Pay／Google Pay／PayMe／AlipayHK／WeChat Pay）。Google 評分 <strong>5.0（24 個評論）</strong>。<br><br>
+    ⚠️ <strong>三點要照實講</strong>：<br>
+    ① 呢度本質係 wellness club 附設 café，周末做完桑拿／冰浴嘅人會喺大堂食嘢傾偈 —— 想「靜靜地飲一杯手沖」，平日早上會舒服好多；<br>
+    ② 桑拿／冰浴係另一套收費同預約流程，同飲咖啡分開計，價錢官網要自己問（我冇見到公開價目，唔作數）；<br>
+    ③ 官網自稱有「全港唯一 ice plunge」—— 呢句係<strong>官網自己嘅講法</strong>，我未獨立核實，當宣傳語睇。<br><br>
+    🕗 <strong>營業時間：每日 08:00–21:00</strong>（手沖地圖逐日列同樣時間；官網地址頁、wellnesshubhk 2026 年 10 月、IG bio「8am-9pm」一致）。<br><br>
+    📞 6828 5988；IG @kinship.hk；官網 kinship.hk。<br><br>
+    📍 <strong>地址核對</strong>：堅道 88 號 Shop A-C —— 官網（88 Caine Road）、Wellness Hub HK（2026 年 10 月查，Mid-Levels／Central）、手沖地圖（附 Google place）、IG 帖文四處一致。
+  </div>
+  <div class="tags">
+    <span>手沖 $65-75</span><span>中環堅道</span><span>Moonway 豆</span><span>V60／Switch</span><span>手沖品鑑套餐</span><span>08:00-21:00</span><span>可帶電腦</span>
+  </div>
+</div>
+
+<div class="card">
+  <h3>April Coffee Lab<span class="new-badge">11月搬家</span></h3>
+  <div class="location">📍 <span>銅鑼灣</span> 恩平道 28 號 利園二期（Lee Garden Two）2 樓 201A 號舖（港鐵銅鑼灣站 F2 出口步行約 3 分鐘）</div>
+  <div class="desc">
+    <strong>元朗起家 → 西營盤 → 2026 年 11 月 19 日 soft opening 搬入利園二期，招牌紅色主調照搬入商場</strong> — 品牌官方 Facebook 11 月 16 日預告「New spot, same passion.」，11 月 17 日再出帖：<strong>「November 19 will be our soft opening day, opening at 10:00 AM. SHOP 201A, LEE GARDEN TWO, 28 YUN PING ROAD, CAUSEWAY BAY」</strong>。即係搬遷日期同地址係品牌自己公布嘅，唔係靠網民傳。<br><br>
+    ☕ <strong>手沖</strong>：探店 IG（Tetsu Footprints HK，2026-11-20）實飲 <strong>Rwanda Bugoyi Factory Natural $70</strong>；另一位食評人（2026-12-04）嘅相片清單直接列出 <strong>「Pour Over☕️」</strong>，即係新店有手沖。品牌本身有自家烘焙豆，豆分 <strong>Nutty／Fruity</strong> 兩條線（Cappuccino $42）。<br><br>
+    🍰 <strong>食物係佢嘅賣點</strong>：Cinnamon Roll、Bagel、Banana Bread（$50）、Mango Pandan Coconut Chiffon Cake、Chocolate Chips Cookie（$45）—— 商場店走「買杯啡＋件餅」嘅快速補給路線。<br><br>
+    ⚠️ <strong>要留意</strong>：<br>
+    ① <strong>營業時間未正式公布</strong> —— 官方只講軟開幕日 10:00 開門，收市時間冇寫；商場舖一般跟利園時段，但我不作數，<strong>去前睇 IG @aprilcoffeelab</strong>；<br>
+    ② <strong>堂食座位唔多</strong>（Threads 探店文 2026-11-23 特別提醒「店內堂食座位唔多，想坐低慢慢歎就記得留意」）；<br>
+    ③ <strong>行錯期數會白行</strong>：利園二期＝恩平道 28 號；利園一期係希慎道 33 號、利園三期係新寧道 1 號 —— 有網民寫「新寧道 1 號」，我採用<strong>官方 + SCMP 嘅寫法（恩平道 28 號 利園二期）</strong>。<br><br>
+    📍 <strong>地址核對</strong>：品牌官方 FB（28 Yun Ping Road）、SCMP〈7 new Hong Kong cafes…December 2026〉（2026-12-01：Shop 201A, Lee Garden Two, 28 Yun Ping Road）、多個 IG 探店（恩平道 28 號利園二期 2 樓 201A）三類來源一致。<br><br>
+    💡 品牌另有元朗店（元朗裕榮徑 11 號地下 22 號舖）—— 兩個地址係唔同店，唔好搞亂。
+  </div>
+  <div class="tags">
+    <span>有手沖</span><span>銅鑼灣利園</span><span>手沖 $70</span><span>自家烘焙</span><span>11月19日新址</span><span>商場舖</span><span>時間未公布</span>
+  </div>
+</div>
+
+<!-- ===== SECTION: 九龍 ===== -->
+<div class="section-title">🌆 九龍區 — 西九滙搬遷新舖 x 觀塘工廈三樓</div>
+
+<div class="card">
+  <h3>Craft Coffee Roaster<span class="new-badge">搬入西九滙</span></h3>
+  <div class="location">📍 <span>大角咀</span> 櫻桃街 38 號 西九滙（West 9 Zone）地下 G16 號舖（港鐵奧運站步行約 2 分鐘）</div>
+  <div class="desc">
+    <strong>大角咀店 2026 年 1 月由大角咀道 29 號搬入西九滙 —— 地方大咗、空間感同採光度十足</strong> — 呢間係 Vol.16 頁尾寫住「下期候選」嘅一間（當時要釐清同 Vol.7 介紹過嘅品牌關係）。今次查清楚：<strong>係同一個品牌</strong>，灣仔店（摩理臣山道 4-6 號，Vol.7 出過）同大角咀店並存，大角咀店就係今年年頭搬入商場嘅新址。<br><br>
+    ☕ <strong>手沖主打、自家烘焙、多款手沖豆</strong>（手沖地圖 2026 年 10 月核實）—— 長年食評都提佢<strong>「手沖豆單豐富、更新勤快，常見到比較小眾嘅豆，處理法上亦好超前」</strong>（OpenRice 食評）。門市有賣自家烘焙單品豆，可以買豆返屋企。<br><br>
+    🏆 <strong>來頭</strong>：由<strong>香港咖啡沖煮大賽冠軍</strong>創立（U Food），品牌長期去玻利維亞、埃塞俄比亞等產地自己揀豆。Old 大角咀店喺咖啡圈有「最佳咖啡館之一」嘅口碑。<br><br>
+    ⚠️ <strong>兩點要照實講</strong>：<br>
+    ① <strong>手沖價錢官方未公布</strong>（手沖地圖該欄空白）—— 我唔作數，現場問；<br>
+    ② <strong>舖頭細</strong>：舊舖只有十幾位、週末常滿；新舖環境闊落咗，但網民講明「店面細小」為主賣豆＋外賣，想坐低就要睇彩數。<br><br>
+    🕗 <strong>營業時間：一至五 08:00–17:00；六日 09:00–17:00</strong>（手沖地圖 2026 年 10 月核實；U Food 寫 08:00–17:00、六日 09:00–17:00 一致）—— <strong>留意 17:00 就收</strong>，唔係夜晚店。<br><br>
+    📞 5109 6770；IG @craftcoffeehk；官網 craftcoffeeroaster.hk。<br><br>
+    📍 <strong>地址核對</strong>：櫻桃街 38 號西九滙地下 G16 號舖 —— 手沖地圖（附 Google place）、西九滙商場商戶目錄（w9zkids／陽光房地產）、U Food、OpenRice、IG 探店（2026-01-03）五處一致。
+  </div>
+  <div class="tags">
+    <span>手沖主打</span><span>大角咀西九滙</span><span>自家烘焙</span><span>多款手沖豆</span><span>奧運站2分鐘</span><span>17:00收</span>
+  </div>
+</div>
+
+<div class="card">
+  <h3>Handrip Coffee<span class="new-badge">工廈樓上</span></h3>
+  <div class="location">📍 <span>觀塘</span> 開源道 60 號 駱駝漆大廈第三座 3 樓 E2 室（港鐵觀塘站步行約 4 分鐘；<strong>樓上舖</strong>）</div>
+  <div class="desc">
+    <strong>駱駝漆大廈 3 樓 E2 —— 自家烘焙 + 手沖班 + 啡聚，係一間「咖啡工作室」多過 cafe</strong> — 2026 年 11 月先被加入手沖地圖。IG（@handrip_coffee）每一個帖文底下都一樣寫住地址同營業時間，非常好查；品牌亦長期出走市集（apm、利東街、奧海城聖誕市集 12 月 11-13 日）。Google 評分 <strong>5.0（11 個評論）</strong>。<br><br>
+    ☕ <strong>手沖主打、自家烘焙</strong>（手沖地圖 2026 年 11 月核實）—— 有賣咖啡豆、掛耳包、Cold Brew 懶人包（$55／包，25g，六款風味），開<strong>手沖興趣班</strong>同<strong>啡聚</strong>（聚會活動），亦有接批發。呢種「烘焙室型」手沖店香港唔多，出品係自己烘、自己講解。<br><br>
+    ⚠️ <strong>四點要照實講</strong>：<br>
+    ① <strong>手沖一杯幾錢未公布</strong>（手沖地圖該欄空白）—— 我唔作數；<br>
+    ② <strong>工廈樓上舖，手沖地圖都寫明「未有入口提示」</strong> —— 上到 3 樓要搵 E2 室，唔似街舖有招牌；<br>
+    ③ <strong>佢主力係賣豆／班／活動</strong>，未必每次上去都有「即場手沖一杯」嘅堂食服務 —— <strong>建議先 Whatsapp 6898 6388 問當日開唔開、可唔可以試啡</strong>；<br>
+    ④ 星期日休息，公眾假期有變。<br><br>
+    🕗 <strong>營業時間：一至六 12:00–19:00；星期日休息</strong>（IG 所有帖文一致；手沖地圖 2026 年 11 月核實）。<br><br>
+    📞 6898 6388（WhatsApp）；IG @handrip_coffee；網店 handripcoffee.boutir.com。<br><br>
+    📍 <strong>地址核對</strong>：開源道 60 號駱駝漆大廈第三座 3 樓 E2 室 —— IG 帖文（長期重覆標示）、手沖地圖（附 Google place＋英文地址 Unit E2, 3/F, Camel Paint Building Block 3）、網店、localhongkong 四處一致。
+  </div>
+  <div class="tags">
+    <span>手沖主打</span><span>觀塘工廈</span><span>自家烘焙</span><span>手沖班</span><span>有賣豆／Cold Brew</span><span>日休</span><span>先Whatsapp</span>
+  </div>
+</div>
+
+<!-- ===== SECTION: 新界 ===== -->
+<div class="section-title">🌳 新界區 — 屯門預約制一組客 x 元朗後巷手沖</div>
+
+<div class="card">
+  <h3>淺嚐 Sip Coffee<span class="new-badge">要預約</span></h3>
+  <div class="location">📍 <span>屯門</span> 井財街 7 號 地下 6 號舖（港鐵屯門站步行約 12 分鐘；新墟／虹橋一帶）</div>
+  <div class="desc">
+    <strong>只賣咖啡、冇 Wi-Fi、冇食物 —— $150–220 一位，而且改咗預約制、同一時段只招待一組客</strong> — 呢間係今期最「極端」嘅一間：店內極安靜（網民形容「靜到連打鍵盤聲都聽到」），老闆唔希望你嚟做嘢，希望你有杯啡、坐低、乜都唔做。座位約 12 個，日系簡約風。<br><br>
+    ☕ <strong>手沖主打、多款手沖豆，$150–220 一杯</strong>（手沖地圖 2026 年 12 月核實）—— 係全港手沖價錢最高一批，理由係豆嘅等級同「店主幫你配」嘅服務：你講自己想要咩感覺，佢問你幾個問題，然後決定用邊隻豆、邊種沖法。<strong>豆分四個系列：ENCOUNTER／INNOVATIVE／SELECTIVE／COFFEE TREE</strong>，日曬／水洗、烘焙度、香氣、沖煮方法都有得揀。有食評人問佢用咩豆，佢答「一期一會」—— 即係下次嚟會飲到另一隻更配當日環境同心情嘅豆。<br><br>
+    ⚠️ <strong>四點必讀</strong>：<br>
+    ① <strong>2025 年 4 月底起改預約制，同一時段只接待一組客人</strong>；<strong>夜啡時段（要預約）</strong>亦要另外約 —— 直接行入去大概率摸門釘；<br>
+    ② <strong>冇 Wi-Fi、冇食物、冇電話</strong>（食評記錄「電話：無」），聯絡要靠 IG @dann_rapu_tm；<br>
+    ③ <strong>價錢貴</strong>：OpenRice 食評都寫過「價格偏高」，$150–220 一杯係預咗；想要「$65 一杯試豆」嘅話，呢間唔啱你；<br>
+    ④ 付款以現金／PayMe 為主（舊記錄）。<br><br>
+    🕑 <strong>營業時間：一至三、五至日 14:00–20:30；<strong>星期四休息</strong></strong>（手沖地圖 2026 年 12 月核實）—— <strong>下午兩點才開門</strong>，唔好早上去。<br><br>
+    📍 <strong>地址核對</strong>：井財街 7 號地下 6 號舖 —— 手沖地圖（附 Google place，英文 Lakeshore Building）、啡遊記 IG（2024，同一帖中文寫「力生大廈」）、ISHA LIU 部落格、U Food（2021）、OpenRice 五處一致在「井財街 7 號 6 號舖」；<strong>大廈中文名各來源唔一致（湖景大廈／力生大廈）</strong>，認街號同 6 號舖最穩。
+  </div>
+  <div class="tags">
+    <span>手沖 $150-220</span><span>屯門井財街</span><span>預約制</span><span>只賣咖啡</span><span>無Wi-Fi</span><span>14:00開</span><span>四休</span>
+  </div>
+</div>
+
+<div class="card">
+  <h3>The Way Coffee<span class="new-badge">後巷小店</span></h3>
+  <div class="location">📍 <span>元朗</span> 合益路 9-15 號 紀業樓 地下 H 號舖（港鐵元朗站步行約 10 分鐘）</div>
+  <div class="desc">
+    <strong>元朗後巷、灰黑簡約裝潢 —— 手沖 $62–90 用 AeroLab 豆，配招牌葡式三文治</strong> — 呢間定位係「食物 + 咖啡」嘅社區小店，但手沖做得認真：店主已認證手沖地圖資料（2026 年 10 月），<strong>約 3 款手沖豆、平日都有豆單</strong>。<br><br>
+    ☕ <strong>手沖資料（手沖地圖，店主已認證）</strong>：<br>
+    • <strong>$62–90 一杯</strong>（豆款常換，按豆定價）<br>
+    • 豆：<strong>AeroLab</strong> 單品豆 + House Blend，另有客座豆<br>
+    • 器具 <strong>V60 / Kalita 蛋糕杯</strong>；風格<strong>乾淨、甜感、明亮酸質，淺焙至中焙</strong>—— 啱 Ming 平時偏嘅非洲淺焙路線<br>
+    • 有賣咖啡豆<br><br>
+    🥪 <strong>食物係真·主角</strong>：全日早餐、<strong>白汁蟹肉蟹籽鹹蛋黃意粉（$80）</strong>、<strong>葡式三文治（$78，每日限量）</strong>—— 芝士、雞扒、腸、火腿加番茄啤酒醬，係佢打響名堂嘅一道。人均約 $100–200。<br><br>
+    🐕 <strong>寵物友善 + 戶外座位</strong>；10–30 個座位、<strong>唔使預約</strong>；付款現金／八達通／PayMe。<br><br>
+    ⚠️ <strong>兩點要照實講</strong>：<br>
+    ① <strong>IG 不時因人手不足臨時休</strong>（2025 年 2 月、2026 年 4 月都出過「休息兩天」通告）→ 去前睇 IG @thewaycoffee_hk；<br>
+    ② <strong>星期一休息</strong>（OpenRice 同 IG 一致；有舊文章寫「每日 09:00–18:00」，以店方最新公布為準）。<br><br>
+    🕘 <strong>營業時間：二至日 09:00–18:00；星期一休息</strong>。<br><br>
+    📞 4404 7434；IG @thewaycoffee_hk。<br><br>
+    📍 <strong>地址核對</strong>：合益路 9-15 號紀業樓地下 H 號舖 —— OpenRice、手沖地圖（附 Google place，Kei Yip Building）、Flow 元朗 cafe 合集、presslogic 元朗 cafe 合集、IG 帖文五處一致。
+  </div>
+  <div class="tags">
+    <span>手沖 $62-90</span><span>元朗合益路</span><span>AeroLab 豆</span><span>V60／Kalita</span><span>葡式三文治</span><span>寵物友善</span><span>一休</span>
+  </div>
+</div>
+
+<!-- ===== TIP BOX ===== -->
+<div class="tip-box">
+  💡 <strong>溫馨提示：</strong> 以上六間資料逐間查證（2026 年 12 月 20 日）「有手沖」同地址均用最少 2 個來源 cross-check（手沖地圖 Quality Life〔部分店主已認證〕、OpenRice、店舖／商場官網、IG／FB／Threads 官方帳號、SCMP、U Food、Flow、ISHA LIU 部落格、Wellness Hub HK、西九滙商戶目錄）。<br><br>
+  ⚠️ <strong>今期四點要特別留意</strong>：<br>
+  ① <strong>淺嚐 Sip Coffee 要預約</strong>（2025 年 4 月底起預約制，一次一組客）＋ <strong>下午兩點才開</strong>＋<strong>週四休</strong>＋冇電話，只靠 IG；<br>
+  ② <strong>Handrip Coffee 係工廈 3 樓樓上舖</strong>，主打賣豆／手沖班／啡聚，<strong>建議先 Whatsapp 6898 6388</strong>；<br>
+  ③ <strong>April Coffee Lab 收市時間官方未公布</strong>（只公布 11 月 19 日軟開幕 10:00 開門）→ 去前睇 IG；<br>
+  ④ <strong>Craft Coffee Roaster 同 Kinship 嘅手沖價錢</strong>：Craft 官方未公布（現場問）；Kinship 有公開 $65–75。<br><br>
+  🕦 <strong>休息日／收市一覽（唔好摸門釘）</strong>：Kinship 每日 08:00–21:00（最夜）；April Coffee Lab 時間未公布；Craft 一至五 08:00–17:00、六日 09:00–17:00；Handrip 一至六 12:00–19:00（<strong>日休</strong>）；淺嚐 一至三、五至日 14:00–20:30（<strong>四休</strong>）；The Way 二至日 09:00–18:00（<strong>一休</strong>）。<br><br>
+  🗺️ <strong>如果想一日走兩間</strong>：港島線可以「中環 Kinship（08:00 開，飲完可以行落中環街市）」→ 搭電車到銅鑼灣「April Coffee Lab（利園二期 2 樓，商場內時間彈性）」；九龍線可以「大角咀 Craft（08:00 開，奧運站 2 分鐘）」→ 觀塘線兩個站到「Handrip（12:00 開，記得先 Whatsapp）」。新界西就「屯門淺嚐（14:00 開，要預約）」→ 屯馬線／輕鐵轉去「元朗 The Way（18:00 收，要趕）」。<br><br>
+  📌 <strong>六間全部新面孔</strong>，未喺 Vol.1-16 出現過（Craft Coffee Roaster 大角咀店喺 Vol.16 頁尾列過「下期候選」，今期釐清同 Vol.7 灣仔店同品牌、正式出；Kinship、April Coffee Lab、Handrip、淺嚐、The Way 五間係首次出現）。<br><br>
+  🔎 <strong>今期查證時剔除／待查嘅店（照實交代）</strong>：<br>
+  • <strong>The Coffee Journal（炮台山）</strong> —— 手沖地圖 11 月 FB 帖列佢為「新加入地圖」，但 12 月炮台山區頁嘅 8 間手沖店名單已經冇佢 → <strong>現況未確認，今期唔出</strong>；<br>
+  • <strong>咖啡賞館 Browny Cafe（荃灣昌寧商場）</strong> —— 手沖地圖仍列「有手沖、有賣豆、熱門 #5」，但最新核實日期未更新到 2026 → 待查；<br>
+  • <strong>Barista Jam（上環蘇杭街）</strong> —— 地址仍有「97 號」同「126-128 號」兩種寫法，未統一 → 待查；<br>
+  • <strong>Between Coffee（中環大館）</strong> —— Time Out 仍標「已結業」，其他來源寫營業 → 現況未確認，唔出。<br><br>
+  🔍 <strong>下期候選（暫未夠料，今期唔出）</strong>：Coffee NS（灣仔）、Trois Cafe（中環）、BLA BLA by sensory ZERO（灣仔）、neoart3 COFFEE Lover（西貢，店主已認證、手沖 $88–108）、Relax Coffee（葵興）、Restart Coffee Roasters（地址仍待核）、Slow Coffee Club（銅鑼灣 Fashion Walk，營運狀況待確認）。<br><br>
+  ⚰️ <strong>結業記錄</strong>：Suit Coffee &amp; Sake（中環華賢坊東，Time Out 標已結業）；大埔「Coffee Obsession」2026 年 1 月 25 日已結業；Filters Lane（上環堅道）已結業；Elixir（中環美輪街）原址已由 Nook Coffee 接手。<br><br>
+  ☕ 試到正嘅手沖店，記得話俾我知！😊
+</div>
+
+</div><!-- /container -->
+
+<div class="footer" style="text-align:center; color:#6f6459; font-size:0.76rem; margin-top:22px;">
+  🏔️ 由 無虛 (mo mo) 為 Ming 每週整理 — 全部逐間 fact check 確認<br>
+  <span style="font-size:0.68rem;">香港手沖咖啡店推介 Vol.17 — 2026年12月20日 — 分享版本</span>
+</div>
+
+</body>
+</html>
