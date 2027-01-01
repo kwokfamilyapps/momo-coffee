@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>697 首程控股 每週股價分析 2026-12-28 至 2027-01-01</title>
+<style>
+html { font-size: 32px; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; padding: 0;
+  background: #f0e8d8;
+  color: #1a1a16;
+  font-family: -apple-system, "Segoe UI", "Noto Sans HK", "Microsoft JhengHei", sans-serif;
+  font-size: 1rem;
+  line-height: 2.0;
+  -webkit-text-size-adjust: 100%;
+}
+.wrap { max-width: 1180px; margin: 0 auto; padding: 28px 22px 60px; }
+h1, h2, h3 { font-family: Georgia, "Noto Serif HK", "Times New Roman", serif; line-height: 1.35; }
+h1 { font-size: 2rem; margin: 0 0 8px; letter-spacing: .5px; }
+h2 { font-size: 1.35rem; margin: 44px 0 16px; padding-bottom: 10px; border-bottom: 3px solid #4a6b3a; }
+h3 { font-size: 1.1rem; margin: 26px 0 10px; color: #3d5a2e; }
+.header {
+  background: linear-gradient(140deg, #3d5a2e 0%, #5c7d45 55%, #8a6f43 100%);
+  color: #f7f2e4; border-radius: 18px; padding: 34px 30px; margin-bottom: 10px;
+  box-shadow: 0 8px 26px rgba(60,80,45,.24);
+}
+.header .ticker { font-size: .62em; opacity: .85; font-weight: normal; letter-spacing: 1px; }
+.subtitle { font-size: .82rem; opacity: .95; margin-top: 6px; }
+.gen { font-size: .58rem; opacity: .8; margin-top: 14px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; margin: 26px 0 6px; }
+.card {
+  background: #fbf6e9; border: 2px solid #d8cbb0; border-left: 7px solid #4a6b3a;
+  border-radius: 12px; padding: 18px 20px; min-width: 0;
+}
+.card .lab { font-size: .62rem; letter-spacing: .6px; color: #6b6355; text-transform: uppercase; overflow-wrap: anywhere; }
+.card .val { font-family: Georgia, serif; font-size: 1.5rem; font-weight: bold; margin-top: 4px; letter-spacing: -.5px; white-space: nowrap; }
+.card .note { font-size: .58rem; color: #7a7263; margin-top: 4px; }
+.card.hi { border-left-color: #2f7d3b; }
+.card.lo { border-left-color: #a8342a; }
+.card.gold { border-left-color: #b4882f; background: #fdf7e3; }
+.up { color: #2f7d3b !important; font-weight: bold; }
+.down { color: #a8342a !important; font-weight: bold; }
+.flat { color: #6b6355 !important; }
+.sub { font-size: .55rem; color: #7a7263; font-weight: normal; }
+.big-up { color: #2f7d3b; }
+.big-down { color: #a8342a; }
+.tscroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0 6px; border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; background: #fbf6e9; border-radius: 12px; overflow: hidden; font-size: .82rem; }
+th { background: #4a6b3a; color: #f7f2e4; font-weight: bold; text-align: right; padding: 14px 14px; font-size: .62rem; letter-spacing: .5px; white-space: nowrap; }
+th:first-child { text-align: left; }
+td { padding: 15px 14px; border-bottom: 1px solid #e2d7c1; text-align: right; white-space: nowrap; }
+td:first-child { text-align: left; white-space: normal; }
+td.wrapcell { white-space: normal; }
+.tfall td { white-space: nowrap; }
+.tfall td:first-child { white-space: normal; }
+.tfall td:last-child { white-space: normal; text-align: left; }
+tbody tr:last-child td { border-bottom: none; }
+tbody tr:nth-child(even) { background: #f6efdf; }
+tr.hl { background: #eef3e6 !important; box-shadow: inset 4px 0 0 #4a6b3a; }
+.badge { display: inline-block; background: #4a6b3a; color: #f7f2e4; font-size: .48rem; padding: 1px 8px; border-radius: 20px; vertical-align: middle; margin-left: 6px; font-weight: normal; letter-spacing: .5px; }
+.box { border-radius: 12px; padding: 20px 24px; margin: 20px 0; font-size: .78rem; line-height: 1.9; overflow-wrap: anywhere; }
+.info { background: #fdf7e3; border: 2px solid #e3cd93; border-left: 7px solid #b4882f; }
+.warn { background: #fbf0e8; border: 2px solid #e0bfa8; border-left: 7px solid #a8342a; }
+.ok { background: #eef3e6; border: 2px solid #c3d4b2; border-left: 7px solid #4a6b3a; }
+.box b.t { display: block; font-size: .85rem; margin-bottom: 8px; font-family: Georgia, serif; }
+ul { padding-left: 1.15em; margin: 10px 0; }
+li { margin-bottom: 10px; font-size: .8rem; overflow-wrap: anywhere; }
+.kv { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin: 12px 0; }
+.kv div { background: #fbf6e9; border: 2px solid #e2d7c1; border-radius: 10px; padding: 14px 16px; font-size: .72rem; min-width: 0; overflow-wrap: anywhere; }
+.kv b { display: block; font-size: 1rem; font-family: Georgia, serif; margin-top: 2px; overflow-wrap: anywhere; }
+.bar-wrap { background: #e6dcc6; border-radius: 10px; height: 34px; position: relative; margin: 18px 0 8px; border: 2px solid #d8cbb0; }
+.bar-fill { background: linear-gradient(90deg, #8a6f43, #4a6b3a); height: 100%; border-radius: 8px; }
+.bar-mark { position: absolute; top: -10px; bottom: -10px; width: 5px; background: #a8342a; border-radius: 3px; }
+.bar-lab { display: flex; justify-content: space-between; font-size: .58rem; color: #6b6355; gap: 10px; flex-wrap: wrap; }
+.footer { margin-top: 54px; padding-top: 22px; border-top: 2px solid #d8cbb0; font-size: .55rem; color: #7a7263; line-height: 1.9; }
+@media (max-width: 700px) {
+  html { font-size: 26px; }
+  .wrap { padding: 18px 14px 46px; }
+  h1 { font-size: 1.55rem; }
+  .header { padding: 26px 20px; }
+  .cards { grid-template-columns: 1fr; gap: 10px; }
+  .card { padding: 13px 14px; }
+  .card .val { font-size: 1.25rem; }
+  table { font-size: 1rem; min-width: 620px; }
+  th, td { padding: 12px 8px; }
+  ul, li { font-size: 1rem; }
+  .box { font-size: 1rem; padding: 16px 16px; }
+  .kv div { font-size: .9rem; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="header">
+    <h1>📊 697 首程控股 <span class="ticker">0697.HK</span></h1>
+    <div class="subtitle">每週股價分析 · 2026年12月28日（一）至 2027年1月1日（五）</div>
+    <div class="gen">生成時間：2027-01-01 20:1x HKT · 數據源：騰訊 gtimg 原始日線 ＋ Yahoo chart 未調整日線（逐日核對）＋ 騰訊 1 分鐘 bar（高低位時間／VWAP）＋ HKEXnews 翌日披露報表（回購）＋ HKEXnews 公告列表</div>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="lab">週開市價</div>
+      <div class="val">$1.355</div>
+      <div class="note">12/28 開市（上週四 12/24 半日市收 $1.355，平開）</div>
+    </div>
+    <div class="card hi">
+      <div class="lab">週最高</div>
+      <div class="val big-up">$1.410</div>
+      <div class="note">12/30 星期三 09:46 分鐘內價位（1 分鐘 bar）；分鐘收市價最高 $1.405</div>
+    </div>
+    <div class="card lo">
+      <div class="lab">週最低</div>
+      <div class="val big-down">$1.320</div>
+      <div class="note">12/28 星期一 09:41 見底（開市 11 分鐘後），同日收 $1.330</div>
+    </div>
+    <div class="card">
+      <div class="lab">週收市價</div>
+      <div class="val">$1.390</div>
+      <div class="note">12/31 除夕半日市 12:00 收市（成交 517 萬股）</div>
+    </div>
+    <div class="card gold">
+      <div class="lab">週變幅（對上週收市）</div>
+      <div class="val up">+$0.035</div>
+      <div class="note">+2.58%（本週無除淨，純價格＝含息總回報）</div>
+    </div>
+    <div class="card gold">
+      <div class="lab">全週總成交</div>
+      <div class="val">4,073.3 萬股</div>
+      <div class="note">40,733,200 股 · 4 個交易日日均 1,018.3 萬股</div>
+    </div>
+  </div>
+
+  <div class="box info">
+    <b class="t">🗓️ 本週 4 個交易日：12/31 除夕半日市（12:00 收市）、2027-01-01 元旦休市</b>
+    上週（12/21–12/24）同樣係 4 個交易日（12/24 半日市、12/25 聖誕休市），所以本週同下週嘅成交比較<b>日數對等</b>，
+    週環比與日均環比剛好都係 <b>-26.6%</b>（全週 40,733,200 股 vs 上週 55,499,832 股；日均 10,183,300 vs 13,874,958）。
+    上週 12/10 已除淨第二期特別股息，本週全部日子都在除淨日之後，原始價＝前復權價，<b>冇股息調整偏差</b>。
+  </div>
+
+  <h2>📅 逐日行情（本週 4 個交易日）</h2>
+  <div class="tscroll">
+    <table>
+      <thead><tr>
+        <th>日期</th><th>開市</th><th>最高</th><th>最低</th><th>收市</th>
+        <th>收市 vs 前收</th><th>成交量（股）</th><th>公司回購</th>
+      </tr></thead>
+      <tbody>
+<tr><td><b>12/28</b><br><span class="sub">星期一</span></td><td>1.355</td><td>1.355</td><td>1.320</td><td><b>1.330</b></td><td class="down">▼ 0.025<br><span class="sub">-1.85%</span></td><td>10,394,000</td><td>920,000 股<br><span class="sub">均價 $1.3379</span></td></tr>
+      <tr><td><b>12/29</b><br><span class="sub">星期二</span></td><td>1.335</td><td>1.390</td><td>1.335</td><td><b>1.385</b></td><td class="up">▲ 0.055<br><span class="sub">+4.14%</span></td><td>12,172,000</td><td>350,000 股<br><span class="sub">均價 $1.3882</span></td></tr>
+      <tr><td><b>12/30</b><br><span class="sub">星期三</span></td><td>1.390</td><td>1.410</td><td>1.380</td><td><b>1.395</b></td><td class="up">▲ 0.010<br><span class="sub">+0.72%</span></td><td>12,994,400</td><td>500,000 股<br><span class="sub">均價 $1.3955</span></td></tr>
+      <tr><td><b>12/31</b><br><span class="sub">星期四 <span class="sub">半日市</span></span></td><td>1.395</td><td>1.395</td><td>1.370</td><td><b>1.390</b></td><td class="down">▼ 0.005<br><span class="sub">-0.36%</span></td><td>5,172,800</td><td>700,000 股<br><span class="sub">均價 $1.3936</span></td></tr>
+      <tr><td><b>01/01</b><br><span class="sub">星期五</span></td><td class="wrapcell" colspan="7">🎉 元旦公眾假期 — 港股休市（A 股同休；無交易日數據）。下一個交易日：2027-01-04（一）</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="box info">
+    <b class="t">📌 本週行情骨幹：星期一跌穿 1.32 後兩日反彈，全週收升 2.58%，同業一週跌 7–14%</b>
+    星期一（12/28）平開 $1.355 即全日高位，之後單邊下滑，<b>09:41 見全週低位 $1.320</b>，收 $1.330（-1.85%）——
+    承接 12/25 A 股宇樹 -4.88% 嘅假期壓力；<br>
+    星期二（12/29）高開 $1.335，11:32 衝高至 $1.390（同日高位，共 10 分鐘），收 $1.385（<b>+4.14%，全週最大單日升幅</b>）；
+    <b>當晚 19:25 公司出「推進物理 AI 戰略佈局」自願公告</b>（收市後刊發）；<br>
+    星期三（12/30）高開 $1.390，早段 09:46 分鐘內觸及 <b>全週高位 $1.410</b>（分鐘收市價最高 $1.405，維持 27 分鐘），
+    午後回吐至 15:19 低位 $1.380，尾段收復收 $1.395（+0.72%）—— 當早 07:22 出「投資螞蟻靈波（Ant Robby）」公告；<br>
+    星期四（12/31 除夕半日市）開 $1.395 即日高（4 分鐘），10:38 低 $1.370，之後 1.370–1.395 橫行，12:00 收 $1.390（-0.36%），
+    成交只有 5,172,800 股；<b>收市後 3 分鐘內連出 3 條公告</b>（翌日披露報表 ＋ 兩份持續關連交易框架協議）；<br>
+    星期五（01/01）元旦公眾假期，港股同 A 股休市。<br>
+    全週收市 $1.390 較上週 $1.355 <b>升 +$0.035（+2.58%）</b>：上週（-0.73%）嘅回調一週內收復，並重新企上 $1.390。
+  </div>
+
+  <h2>📈 近 6 週趨勢</h2>
+  <div class="tscroll">
+    <table>
+      <thead><tr>
+        <th>交易週</th><th>週開市</th><th>週最高</th><th>週最低</th><th>週收市</th><th>週變幅</th><th>週成交（股）</th><th>日數</th>
+      </tr></thead>
+      <tbody>
+<tr class="hl"><td><b>12/28–12/31</b> <span class="badge">本週</span></td><td>1.355</td><td>1.410</td><td>1.320</td><td><b>1.390</b></td><td class="up">+0.035<br><span class="sub">+2.58%</span></td><td>40,733,200</td><td>4</td></tr>
+      <tr><td><b>12/21–12/24</b></td><td>1.365</td><td>1.410</td><td>1.320</td><td><b>1.355</b></td><td class="down">-0.010<br><span class="sub">-0.73%</span></td><td>55,499,832</td><td>4</td></tr>
+      <tr><td><b>12/14–12/18</b></td><td>1.330</td><td>1.410</td><td>1.325</td><td><b>1.365</b></td><td class="up">+0.045<br><span class="sub">+3.41%</span></td><td>78,700,683</td><td>5</td></tr>
+      <tr><td><b>12/07–12/11</b></td><td>1.270</td><td>1.325</td><td>1.245</td><td><b>1.320</b></td><td class="up">+0.055<br><span class="sub">+4.35%</span></td><td>85,460,315</td><td>5</td></tr>
+      <tr><td><b>11/30–12/04</b></td><td>1.220</td><td>1.295</td><td>1.190</td><td><b>1.265</b></td><td class="up">+0.065<br><span class="sub">+5.42%</span></td><td>92,027,800</td><td>5</td></tr>
+      <tr><td><b>11/23–11/27</b></td><td>1.120</td><td>1.210</td><td>1.080</td><td><b>1.200</b></td><td class="up">+0.075<br><span class="sub">+6.67%</span></td><td>95,111,239</td><td>5</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="box ok">
+    <b class="t">🔁 一週回調即刻收復：由 11/23 低位 $1.080 起累計 +28.70%，但每週成交持續縮</b>
+    11/23 週起連續四週上升（+6.67% → +5.42% → +4.35% → +3.41%），上週（12/21–12/24）首次收跌 -0.73%，
+    本週即刻反彈 <b>+2.58%</b> 收 $1.390，重返 12 月高位區之下、$1.410 阻力之下。
+    由 11/23 低位 $1.080 計，累計反彈升幅 <b>+$0.310（+28.70%）</b>。<br>
+    ⚠️ <b>但係睇成交量：</b>五個星期連續縮量（95.1M → 92.0M → 85.5M → 78.7M → 55.5M → 40.7M），
+    本週 40,733,200 股係近 6 週最低。即係話——<b>價格升、成交縮</b>（價升量縮），本週仲要靠公司回購 247 萬股（佔全週 6.06%）撐住。
+  </div>
+
+  <h2>📊 成交量分析</h2>
+  <div class="kv">
+    <div>本週總成交<b>40,733,200 股</b></div>
+    <div>日均成交（4 日）<b>10,183,300 股</b></div>
+    <div>上週總成交（4 日）<b>55,499,832 股</b></div>
+    <div>日均環比<b class="down">-26.6%</b></div>
+    <div>最活躍一日<b>12/30 · 12,994,400 股</b></div>
+    <div>最靜一日<b>12/31 · 5,172,800 股</b><br><span class="sub">半日市，唔可以直接比</span></div>
+  </div>
+  <ul>
+    <li><b>量能連續 5 週縮：</b>本週 40,733,200 股，較上週 55,499,832 股跌 <b>-26.6%</b>；
+      日均 10,183,300 股 vs 上週日均 13,874,958 股都係 <b>-26.6%</b>（兩週同樣 4 個交易日、同樣有一日半日市，可以直接比）。
+      10 日均量 12,919,356 股，本週日均只有 10 日均量嘅 <b>79%</b>。</li>
+    <li><b>價升量縮：</b>12/29 +4.14% 嗰日成交 12.17M、12/30 +0.72% 成交 12.99M（全週最活躍），
+      但兩日加起 25.17M 都少過上週同樣兩日嘅量；升勢冇成交量配合，靠嘅係公告情緒 ＋ 公司回購盤。</li>
+    <li><b>回購佔全週成交 6.06%：</b>本週回購 2,470,000 股（上週 6,940,000 股，日均 617,500 vs 1,735,000 ＝ <b>-64.4%</b>）。
+      12/31 半日市單日回購 700,000 股已經佔當日成交 <b>13.53%</b>（本週最高佔比）—— 半日市更容易被回購撐住個價。
+      扣除回購後，市場自身成交約 38,263,200 股（日均 9.57M）。</li>
+    <li><b>12/31 半日市唔可以同全日比：</b>5,172,800 股 ÷ 約 151 個交易分鐘 ≈ 每分鐘 34,257 股，
+      vs 12/30 全日 12,994,400 ÷ 331 分鐘 ≈ 39,258 股（-12.7%）—— 半日市縮量幅度唔算誇張。</li>
+    <li><b>成交量數據可靠性：</b>本地輪詢 CSV 嘅成交量欄係「每分鐘 bar 量」，重複 poll 會重複累計，唔可以加總當全日成交；
+      本報告一律用交易所日線成交量（騰訊日線，並以騰訊 1 分鐘 bar 累計逐日核對，四日 100% 吻合）。</li>
+  </ul>
+
+  <h2>🕰️ 日內時間軸（1 分鐘 bar 重建）</h2>
+  <div class="tscroll">
+    <table class="tfall">
+      <thead><tr><th>日期</th><th>低位時間</th><th>高位時間</th><th>日內特徵</th></tr></thead>
+      <tbody>
+        <tr><td><b>12/28</b> 一</td><td>09:41<br><span class="sub">$1.320（1 分鐘）</span></td><td>09:30<br><span class="sub">$1.355（＝開市，1 分鐘）</span></td><td>平開即全日高位，之後單邊下滑，開市 11 分鐘即見全週低位，尾段回穩收 $1.330</td></tr>
+        <tr><td><b>12/29</b> 二</td><td>09:30<br><span class="sub">$1.335（開市，6 分鐘）</span></td><td>11:32<br><span class="sub">$1.390（10 分鐘）</span></td><td>高開 $0.005，早段反覆向上，11:32 觸 $1.390 後回落，收 $1.385（+4.14%）</td></tr>
+        <tr><td><b>12/30</b> 三</td><td>15:19<br><span class="sub">$1.380（17 分鐘）</span></td><td>09:46<br><span class="sub">$1.410（分鐘內價位）</span></td><td>高開 $0.005，09:35 起兩段企 $1.405（09:35–09:54、10:33–10:41 共 27 分鐘），09:46 分鐘內觸及 $1.410（該分鐘成交 36.4 萬股）；午後回吐至 $1.380，尾段收復</td></tr>
+        <tr><td><b>12/31</b> 四<br><span class="sub">半日市</span></td><td>10:38<br><span class="sub">$1.370（22 分鐘）</span></td><td>09:30<br><span class="sub">$1.395（＝開市，4 分鐘）</span></td><td>開市即日高，10:38 見日低，之後 1.370–1.395 橫行，12:00 收 $1.390，半日成交 517 萬股</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="box info">
+    <b class="t">⏱️ 高低位時間點解重要</b>
+    12/28 係<b>「開高收低、一浪低於一浪」</b>嘅弱勢日：開市價就係全日高位 $1.355，11 分鐘後就插到全週低位 $1.320（收 $1.330）；
+    12/29、12/30 兩日嘅日高都出喺<b>上午早段至中段</b>（11:32 / 09:46），午後回吐 —— 屬「早段衝高、尾段收復」形態，唔係一路單邊升。
+    12/30 嘅日高 $1.410 只喺分鐘內出現（1 分鐘 bar 09:46 錄到，騰訊分鐘<b>收市價</b>最高只係 $1.405）→ <b>$1.410 呢個位係「摸到」而唔係「站得穩」</b>。
+    （1 分鐘 bar 只有每分鐘最後價，冇分鐘內高低；12/30 嘅 09:46 係本地 yfinance 1 分鐘 bar 嘅 high 紀錄，同日其餘時間冇再見 $1.410。）
+  </div>
+
+  <h2>🔄 本週回購追蹤（翌日披露報表，一手官方）</h2>
+  <div class="tscroll">
+    <table>
+      <thead><tr>
+        <th>日期</th><th>回購股數</th><th>回購均價</th><th>當日回購價區間</th><th>涉資金額（HK$）</th><th>均價 vs 當日 VWAP</th><th>佔當日成交</th>
+      </tr></thead>
+      <tbody>
+<tr><td><b>12/28</b> 星期一</td><td>920,000</td><td>$1.3379</td><td>$1.330 – $1.355</td><td>1,230,845.05</td><td>+0.0059</td><td>8.85%</td></tr>
+      <tr><td><b>12/29</b> 星期二</td><td>350,000</td><td>$1.3882</td><td>$1.385 – $1.390</td><td>485,886.10</td><td>+0.0121</td><td>2.88%</td></tr>
+      <tr><td><b>12/30</b> 星期三</td><td>500,000</td><td>$1.3955</td><td>$1.390 – $1.395</td><td>697,773.00</td><td>+0.0026</td><td>3.85%</td></tr>
+      <tr><td><b>12/31</b> 星期四</td><td>700,000</td><td>$1.3936</td><td>$1.390 – $1.395</td><td>975,529.30</td><td>+0.0112</td><td>13.53%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="kv">
+    <div>本週回購合計<b>2,470,000 股</b></div>
+    <div>本週回購金額<b>HK$339.0 萬</b></div>
+    <div>本週回購均價<b>$1.3725</b></div>
+    <div>佔全週成交<b>6.06%</b></div>
+    <div>累計回購（至 12/31 官方）<b>3.385 億股</b></div>
+    <div>佔回購授權上限<b>41.32%</b></div>
+  </div>
+  <ul>
+    <li><b>力度連續兩週回落：</b>本週 4 日回購 <b>2,470,000 股</b>（上週 6,940,000 股，日均 617,500 vs 1,735,000 ＝ <b>-64.4%</b>）。
+      逐日 920,000 → 350,000 → 500,000 → 700,000，中間兩日縮到 35–50 萬股，12/31 半日市反而加到 70 萬股。</li>
+    <li><b>本週係「追價買」少少：</b>全週回購均價 <b>$1.3725</b> 高過全週 VWAP <b>$1.3711</b>（+$0.0014）；
+      逐日睇 4 日全部都係均價高過當日 VWAP（12/29 +$0.0121 最高、12/30 接近平價 $1.3955 vs VWAP $1.3930）。
+      對比上週（均價低過 VWAP $0.0100，低位接貨）→ <b>公司買盤由「低位接貨」變返「托住升勢」</b>。</li>
+    <li><b>官方報表內部差異（照實列，唔自行修正）：</b>12/30 報表 500,000 股 × 申報最高 $1.395 ＝ $697,500，但實付 $697,773（多 $273）。
+      本報告均價一律用「實付總額 ÷ 股數」，區間用報表申報嘅最高／最低價。</li>
+    <li><b>股本變化對得上（兩條線互證）：</b>已發行股份（不含庫存）由 12/24 嘅 7,857,487,161 股減至 12/31 嘅
+      <b>7,855,017,161 股</b>，4 日減 <b>2,470,000 股</b>，剛好等於本週回購總數；
+      累計回購由 336,076,000 股升至 <b>338,546,000 股</b>（+2,470,000）—— 兩條線同本週回購股數完全對上。</li>
+  </ul>
+  <div class="box info">
+    <b class="t">📎 回購授權、禁售期與市值</b>
+    回購授權於 2026-04-20 股東會通過，上限 <b>819,356,316 股</b>。截至 12/31（官方翌日披露報表）累計回購 <b>338,546,000 股（授權 41.32%）</b>，
+    佔現時已發行股份（不含庫存）7,855,017,161 股嘅 <b>4.31%</b>；回購股份全部持作庫存股份（庫存 544,860,000 股）。
+    每次回購後禁售期順延，現時 <b>至 2027-01-30</b>（不得發新股／出售或轉讓庫存股）。
+    以 $1.390 計，市值約 <b>HK$109.18 億</b>（7,855,017,161 股 × $1.390，同騰訊即時報價 109.18 億一致）。
+    剩餘回購彈藥 ＝ 819,356,316 − 338,546,000 ＝ <b>480,810,316 股</b>，按本週日均 61.75 萬股速度粗略推算約可買 <b>779 個交易日</b>（約 3 年）。
+  </div>
+
+  <h2>🌏 大市／同業對比（12/24 收市 → 12/31 收市）</h2>
+  <div class="tscroll">
+    <table>
+      <thead><tr><th>標的</th><th>12/24 收</th><th>12/31 收</th><th>本週變幅</th></tr></thead>
+      <tbody>
+<tr><td><b>697 首程控股 <span class="sub">(純價格＝含息總回報)</span></b></td><td>1.355</td><td>1.390</td><td class="up">+2.58%</td></tr>
+      <tr><td><b>恒生指數</b></td><td>22,697.41</td><td>22,773.48</td><td class="up">+0.34%</td></tr>
+      <tr><td><b>優必選 09880 <span class="sub">(港股機器人)</span></b></td><td>79.10</td><td>68.35</td><td class="down">-13.59%</td></tr>
+      <tr><td><b>越疆 02432 <span class="sub">(港股機器人)</span></b></td><td>18.75</td><td>16.53</td><td class="down">-11.84%</td></tr>
+      <tr><td><b>宇樹科技 688836.SH <span class="sub">(A 股，人民幣，非港股)</span></b></td><td>725.37</td><td>676.58</td><td class="down">-6.73%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul>
+    <li><b>大幅跑贏大市同同業：</b>恒指本週只升 <b>+0.34%</b>（22,697.41 → 22,773.48），697 升 <b>+2.58%</b>，跑贏恒指 <b>+2.24 個百分點</b>。
+      更關鍵係同業：優必選 <b>-13.59%</b>（79.10 → 68.35）、越疆 <b>-11.84%</b>（18.75 → 16.53）、宇樹 A 股 <b>-6.73%</b>（¥725.37 → ¥676.58）——
+      <b>整個機器人板块一週大跌，只有 697 逆市升 2.58%</b>。</li>
+    <li><b>點解 697 頂得住？</b>① 三條公告：12/29「物理 AI 戰略佈局」、12/30「投資螞蟻靈波（Ant Robby）」、12/31 兩份關連交易框架；
+      ② 連續 4 日回購 247 萬股；③ 697 本身唔係「機器人製造商」估值（主業停車場／物業資產管理＋產業投資），
+      同業殺估值時佢跌幅細、再配合消息反彈 —— 但要留意：呢種「逆板塊」表現持續性，取決於回購同新消息能否接力。</li>
+    <li><b>宇樹科技（688836.SH）：</b>12/24 ¥725.37 → 12/31 ¥676.58（<b>-6.73%</b>），逐日 ¥690.00（12/25）→ ¥692.16 → ¥678.89 → ¥663.85 → ¥676.58（12/31 反彈 +1.92%）。
+      697 經基金層面持宇樹約 3.44%，帳面穿透值 ≠ 697 可直接確認嘅收益（要計出資比例、管理費／附帶權益、未上市項目估值折讓）——
+      只宜當「期權價值」，唔應該直接加落每股 NAV。</li>
+  </ul>
+
+  <h2>🎯 52 週位置</h2>
+  <div class="bar-wrap"><div class="bar-fill" style="width: 23.0%;"></div><div class="bar-mark" style="left: calc(23.0% - 2px);"></div></div>
+  <div class="bar-lab"><span>52 週低 $1.080（2026-11-23）</span><span>現價 $1.390（23.0%）</span><span>52 週高 $2.430（2026-02-23）</span></div>
+  <div class="box info">
+    <b class="t">📍 現價處於 52 週區間 23.0% 位置（上週 20.4%，輕微上移）</b>
+    52 週高位 <b>$2.430</b>（2026-02-23），52 週低位 <b>$1.080</b>（2026-11-23）。
+    現價 $1.390 距 52 週高仍差 <b>$1.040（-42.80%）</b>，距 52 週低高出 <b>$0.310（+28.70%）</b>。
+    20 日區間 $1.225–$1.410；60 日區間 $1.080–$1.410 —— 現價貼近 20 日區間頂部（$1.410 就係本週高位）。
+  </div>
+
+  <h2>🧭 技術觀察與關鍵價位</h2>
+  <div class="kv">
+    <div>短線阻力<b>$1.410</b><br><span class="sub">12/22 同 12/30 兩度受阻（雙頂）</span></div>
+    <div>主要阻力<b>$1.425–$1.440</b><br><span class="sub">9 月上旬高位區</span></div>
+    <div>短線支持<b>$1.370</b><br><span class="sub">12/31 日內低位</span></div>
+    <div>強支持<b>$1.320</b><br><span class="sub">本週低位（12/28 09:41）</span></div>
+    <div>5 日均線<b>$1.371</b><br><span class="sub">收市已重回其上（+1.4%）</span></div>
+    <div>10 日均線<b>$1.374</b><br><span class="sub">收市已重回其上（+1.2%）</span></div>
+    <div>20 日均線<b>$1.342</b><br><span class="sub">中期支持（距現價 -3.5%）</span></div>
+    <div>60 日均線<b>$1.262</b><br><span class="sub">長期趨勢向上（+10.1%）</span></div>
+  </div>
+  <ul>
+    <li><b>短線形勢：</b>收市 $1.390 <b>同時高過 5 日線 $1.371、10 日線 $1.374、20 日線 $1.342、60 日線 $1.262</b>，
+      上週「跌穿 5 日同 10 日線」嘅弱勢一週內修復 → 短線重新轉強，中期上升結構保持完好。</li>
+    <li><b>$1.410 係關鍵阻力（雙頂）：</b>12/22 日內高 $1.410、12/30 日內高 $1.410，兩次都係即日回落（12/30 更係分鐘內價位，收市 $1.395）。
+      要突破就要<b>收市企穩 $1.410 以上</b>，而且單日成交要回升到 1,800 萬股以上（本週最活躍一日只 1,299 萬股）；否則只會再試 $1.37–$1.38。</li>
+    <li><b>向下測試路徑：</b>跌穿 $1.370（12/31 低位）→ 試 $1.355（12/28 開市兼上週收市）→ $1.335（12/29 低位）→ $1.320（本週低位）→ 跌穿就直望 20 日線 $1.342。
+      留意 12/28 低位 $1.320 之後兩日就反彈，加上回購每日買 35–70 萬股，$1.32 一帶有實質買盤痕跡。</li>
+    <li><b>風險訊號：</b>①成交連續 5 週縮（本週日均只 10 日均量 79%），升勢冇量配合；
+      ②回購力度按週計減 64%（247 萬股 vs 上週 694 萬股）；
+      ③全週升幅一半以上集中喺 12/29 一日（+4.14%），而且係公告前；
+      ④同業一週跌 7–14%，若板塊繼續殺估值，697 嘅「抗跌」遲早要補跌；
+      ⑤兩份新 CCT 顯示關連交易規模：金融服務每日信貸／存款上限由 RMB 550M 下調至 370M（-33%）。</li>
+    <li><b>波幅：</b>本週高低波幅 $0.090（6.64%，以 $1.355 計），上週 $0.090（6.59%）—— 波幅收窄 9%；日內最大波幅 12/29 $0.055（4.14%），最小 12/31 $0.025（1.79%，半日市）。</li>
+  </ul>
+
+  <h2>📰 本週消息／事件（HKEXnews 公告列表，12/28–01/01 共 8 條）</h2>
+  <ul>
+    <li><b>回購：4 份翌日披露報表</b>（12/28 17:37、12/29 18:01、12/30 17:24、12/31 14:51），合計 <b>2,470,000 股、HK$3,390,033.45</b>，均價 $1.3725。</li>
+    <li><b>12/29 19:25 自願公告 ——「關於推進物理 AI 戰略佈局」：</b>12/29 第六次董事會專題研究《首程控股物理 AI 戰略報告》，
+      <b>自 2027 年起戰略升維</b>，定位「中國領先的物理 AI 產業投資與場景生態運營平台」；
+      三個方向（工業投資「模型／本體／交付」全鏈、實體空間做試煉場＝停車場／物業／AIDC／租住／醫養、標準化解決方案＋生態）；
+      公告明言現處「關鍵初步階段」，股東買賣應審慎。<b>屬【697 自身】消息，唔係宇樹持股消息。</b></li>
+    <li><b>12/30 07:22 自願公告 ——「關於投資螞蟻靈波」：</b>首程資本旗下（全資附屬）所管理嘅基金投資<b>上海螞蟻靈波科技（Ant Robby）</b>
+      —— 具身原生基礎模型，LingBot 系列，場景包括工業上下料／線束整理／物流分揀／生活服務。
+      ⚠️ <b>公告冇披露投資金額、股權比例、估值或交易條款</b>（全文逐字確認），所以唔可以估算貢獻。</li>
+    <li><b>12/31 14:51 翌日披露報表：</b>回購 700,000 股 @ $1.3936（高 $1.395／低 $1.390、實付 HK$975,529.3）；
+      庫存 544,860,000 股；已發行（不含庫存）7,855,017,161 股；累計回購 338,546,000 股（授權 4.1319%）；禁售期至 2027-01-30。
+      （⚠️ 同日 51 分鐘內公告：見下）</li>
+    <li><b>12/31 15:03 持續關連交易 —— 2027–2029 物業服務框架協議：</b>與首鋼基金，3 年（2027-01-01 至 2029-12-31），
+      年度上限 RMB <b>30M／32M／34M</b>（舊 2026 上限 38M；2026 至 9/30 實際 RMB 8,731,718.61）。</li>
+    <li><b>12/31 15:47 持續關連交易 —— 2027 金融服務框架協議：</b>與首鋼集團財務公司，1 年（2027），
+      每日信貸上限（含新增債券投資）RMB <b>370M</b>、每日存款上限 RMB <b>370M</b>、其他金融服務費 RMB <b>10M</b>
+      —— 2026 年三項上限皆為 RMB 550M → <b>信貸／存款上限下調 33%</b>。
+      兩份 CCT 嘅最高適用百分比率 >0.1% 但 <5% → 申報＋公告＋年度審閱，<b>豁免獨立股東批准</b>。</li>
+    <li><b>12/28（星期一）無非回購公告；12/29 日間亦無公告</b>（兩條都係收市後刊發）→ 12/29 嘅 +4.14% 係公告<b>之前</b>發生，
+      消息面反應要睇 12/30 同之後。</li>
+    <li><b>2027-01-01 元旦：</b>港股同 A 股休市。下一個交易日 <b>2027-01-04（星期一）</b>；12/31 嘅兩份 CCT 同 NDR 會喺 1/4 開市反映。</li>
+  </ul>
+
+  <h2>🔍 數據核實聲明（重要）</h2>
+  <div class="box warn">
+    <b class="t">⚠️ 五個必須講清楚嘅數據細節</b>
+    <ul>
+      <li><b>今日（2027-01-01）冇交易日數據：</b>騰訊日線最後一行係 2026-12-31、Yahoo chart 最後一行亦係 12-31、
+      騰訊即時報價時間戳 2026/12/31 11:59:59（半日市收市）→ 三源確認元旦休市。本報告「週」＝12/28–12/31 共 4 個交易日。</li>
+      <li><b>Yahoo 12/31 日線行壞咗：</b>Yahoo chart API 嘅 2026-12-31 行回報 O=H=L=C=1.380、成交量 <b>0</b>
+      （實際開 $1.395、高 $1.395、低 $1.370、收 $1.390、量 5,172,800）。上週嘅 12/24 行同樣壞（同價、量 0）。
+      所以本報告 OHLCV <b>一律用騰訊日線</b>，並以<b>騰訊 1 分鐘 bar 累計成交量</b>逐日核對：
+      10,394,000／12,172,000／12,994,400／5,172,800 —— <b>四日 100% 吻合</b>。12/28–12/30 三日 Yahoo 同騰訊 OHLCV 完全一致。
+      另外東方財富（東財）日線 API 今日<b>被反爬</b>（4 次 RemoteDisconnected），所以本週冇東財第三源，VWAP 改用騰訊 1 分鐘 bar 累計成交額 ÷ 累計成交量。</li>
+      <li><b>VWAP 計法：</b>騰訊 1 分鐘 bar 最後一條嘅累計成交額 ÷ 累計成交量 —— 12/28 13,844,912 ÷ 10,394,000 ＝ 1.3320；
+      12/29 16,750,742 ÷ 12,172,000 ＝ 1.3762；12/30 18,100,732 ÷ 12,994,400 ＝ 1.3930；12/31 7,151,073 ÷ 5,172,800 ＝ 1.3824。
+      全週 VWAP <b>1.3711</b>（55,847,459 ÷ 40,733,200）。四個單日 VWAP 同各日收市報告嘅數字逐一對上。</li>
+      <li><b>回購數字：</b>股數、累計股數、庫存、已發行股份、禁售期全部<b>今日由 HKEXnews 翌日披露報表（英文版 PDF）重新解碼核實</b>
+      （920,000／350,000／500,000／700,000；累計 336,996,000 → 337,346,000 → 337,846,000 → 338,546,000；禁售期 1/27 → 1/28 → 1/29 → 1/30）。
+      <b>⚠️ 均價／最高／最低／實付金額：</b>今日重新下載嘅四份英文版 PDF 文字層<b>唔包含價格欄</b>（只有股數／餘額／授權數字），
+      所以均價同金額沿用同日收市報告（12/28–12/31）已解碼嘅官方披露數字（同收市報告逐項 assert 過）。本報告並無自行估算。
+      交叉核對：累計回購 +2,470,000 ＝ 已發行（不含庫存）減 2,470,000 ＝ 本週回購股數 ✅。</li>
+      <li><b>其他：</b>恒指／優必選／越疆用騰訊港股日線（12/24 → 12/31）；宇樹用騰訊 A 股前復權日線（人民幣）；
+      52 週高低同 MA 用騰訊原始日線（未復權，同 12/10 除淨後口徑一致）；公告內容來自 HKEXnews 公告列表（8 條，中／英兩版核對）。</li>
+    </ul>
+  </div>
+
+  <div class="footer">
+    報告由 無虛 (mo mo) 自動生成 · 2027-01-01 20:1x HKT · 697 首程控股（0697.HK）每週分析<br>
+    數據源：騰訊 gtimg 原始日線 ＋ Yahoo chart 未調整日線（逐日核對）＋ 騰訊 1 分鐘 bar（高低位時間、VWAP 覆核）＋ HKEXnews 翌日披露報表（回購）＋ HKEXnews 公告列表<br>
+    本報告為數據統計與客觀觀察，不構成任何投資建議。價格資料以交易所正式公佈為準。
+  </div>
+
+</div>
+</body>
+</html>
